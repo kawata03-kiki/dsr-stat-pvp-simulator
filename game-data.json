@@ -1,0 +1,284 @@
+{
+  "meta": {
+    "game": "Dark Souls Remastered",
+    "version": "0.2.0",
+    "catalogStatus": "代表データ。全装備・全派生を網羅した確定版ではありません。"
+  },
+  "rules": {
+    "rollThresholdsPercent": {
+      "fast": 25,
+      "mid": 50,
+      "max": 100
+    },
+    "poiseBreakpoints": [
+      21,
+      31,
+      42,
+      53,
+      61,
+      76
+    ],
+    "rings": {
+      "ハベルの指輪": {
+        "loadMultiplier": 1.5
+      },
+      "寵愛と加護の指輪": {
+        "loadMultiplier": 1.2
+      },
+      "狼の指輪": {
+        "poiseBonus": 40
+      },
+      "暗い木目指輪": {
+        "flipRoll": true
+      }
+    },
+    "weaponScaling": {
+      "E": 0.25,
+      "D": 0.5,
+      "C": 0.75,
+      "B": 1.0,
+      "A": 1.4,
+      "S": 1.8,
+      "なし": 0
+    }
+  },
+  "weapons": [
+    {
+      "id": "longsword",
+      "name": "ロングソード",
+      "type": "直剣",
+      "weight": 3,
+      "attack": 200,
+      "str": "C",
+      "dex": "C",
+      "reqStr": 10,
+      "reqDex": 10
+    },
+    {
+      "id": "uchigatana",
+      "name": "打刀",
+      "type": "刀",
+      "weight": 5,
+      "attack": 225,
+      "str": "E",
+      "dex": "A",
+      "reqStr": 14,
+      "reqDex": 14
+    },
+    {
+      "id": "claymore",
+      "name": "クレイモア",
+      "type": "大剣",
+      "weight": 6,
+      "attack": 200,
+      "str": "C",
+      "dex": "C",
+      "reqStr": 16,
+      "reqDex": 10
+    },
+    {
+      "id": "zweihander",
+      "name": "ツヴァイヘンダー",
+      "type": "特大剣",
+      "weight": 10,
+      "attack": 300,
+      "str": "C",
+      "dex": "D",
+      "reqStr": 24,
+      "reqDex": 10
+    },
+    {
+      "id": "great_club",
+      "name": "グレートクラブ",
+      "type": "大槌",
+      "weight": 12,
+      "attack": 337,
+      "str": "A",
+      "dex": "なし",
+      "reqStr": 28,
+      "reqDex": 0
+    },
+    {
+      "id": "murakumo",
+      "name": "ムラクモ",
+      "type": "大曲剣",
+      "weight": 10,
+      "attack": 280,
+      "str": "E",
+      "dex": "A",
+      "reqStr": 28,
+      "reqDex": 13
+    },
+    {
+      "id": "rapier",
+      "name": "レイピア",
+      "type": "刺剣",
+      "weight": 1.5,
+      "attack": 150,
+      "str": "E",
+      "dex": "B",
+      "reqStr": 8,
+      "reqDex": 12
+    }
+  ],
+  "shields": [
+    {
+      "id": "grass",
+      "name": "草紋の盾",
+      "type": "中盾",
+      "weight": 3
+    },
+    {
+      "id": "heater",
+      "name": "ヒーターシールド",
+      "type": "小盾",
+      "weight": 2
+    },
+    {
+      "id": "bkshield",
+      "name": "黒騎士の盾",
+      "type": "中盾",
+      "weight": 6
+    }
+  ],
+  "armor": [
+    {
+      "id": "ghelm",
+      "name": "巨人の兜",
+      "slot": "head",
+      "weight": 6,
+      "poise": 12,
+      "defPhys": 36,
+      "defMagic": 18,
+      "defFire": 24,
+      "defLightning": 20
+    },
+    {
+      "id": "gbody",
+      "name": "巨人の鎧",
+      "slot": "chest",
+      "weight": 14,
+      "poise": 36,
+      "defPhys": 80,
+      "defMagic": 42,
+      "defFire": 55,
+      "defLightning": 48
+    },
+    {
+      "id": "ghands",
+      "name": "巨人の手甲",
+      "slot": "hands",
+      "weight": 6,
+      "poise": 12,
+      "defPhys": 32,
+      "defMagic": 16,
+      "defFire": 21,
+      "defLightning": 18
+    },
+    {
+      "id": "glegs",
+      "name": "巨人の足甲",
+      "slot": "legs",
+      "weight": 8,
+      "poise": 18,
+      "defPhys": 44,
+      "defMagic": 22,
+      "defFire": 29,
+      "defLightning": 25
+    },
+    {
+      "id": "hhelm",
+      "name": "ハベルの兜",
+      "slot": "head",
+      "weight": 6,
+      "poise": 18,
+      "defPhys": 40,
+      "defMagic": 20,
+      "defFire": 28,
+      "defLightning": 22
+    },
+    {
+      "id": "hbody",
+      "name": "ハベルの鎧",
+      "slot": "chest",
+      "weight": 20,
+      "poise": 36,
+      "defPhys": 92,
+      "defMagic": 46,
+      "defFire": 62,
+      "defLightning": 50
+    },
+    {
+      "id": "hhands",
+      "name": "ハベルの手甲",
+      "slot": "hands",
+      "weight": 6,
+      "poise": 18,
+      "defPhys": 36,
+      "defMagic": 18,
+      "defFire": 24,
+      "defLightning": 20
+    },
+    {
+      "id": "hlegs",
+      "name": "ハベルの足甲",
+      "slot": "legs",
+      "weight": 10,
+      "poise": 18,
+      "defPhys": 50,
+      "defMagic": 25,
+      "defFire": 34,
+      "defLightning": 27
+    }
+  ],
+  "rings": [
+    {
+      "id": "havels",
+      "name": "ハベルの指輪"
+    },
+    {
+      "id": "favor",
+      "name": "寵愛と加護の指輪"
+    },
+    {
+      "id": "wolf",
+      "name": "狼の指輪"
+    },
+    {
+      "id": "dwgr",
+      "name": "暗い木目指輪"
+    }
+  ],
+  "spells": [
+    {
+      "id": "soularrow",
+      "name": "ソウルの矢",
+      "type": "魔術",
+      "slots": 1
+    },
+    {
+      "id": "greatarrow",
+      "name": "強いソウルの矢",
+      "type": "魔術",
+      "slots": 1
+    },
+    {
+      "id": "crystal",
+      "name": "結晶槍",
+      "type": "魔術",
+      "slots": 1
+    },
+    {
+      "id": "power",
+      "name": "内なる大力",
+      "type": "呪術",
+      "slots": 1
+    },
+    {
+      "id": "greatlight",
+      "name": "大王の大剣",
+      "type": "奇跡",
+      "slots": 1
+    }
+  ]
+}
