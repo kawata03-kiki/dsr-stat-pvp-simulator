@@ -1,8 +1,14 @@
 {
   "meta": {
     "game": "Dark Souls Remastered",
-    "version": "0.2.5",
-    "catalogStatus": "代表データ。全装備・全派生を網羅した確定版ではありません。"
+    "version": "0.3.0",
+    "catalogStatus": "武器強化段階選択を追加。攻撃力は簡易概算で、強化派生別の正確な実測値は未収録。",
+    "upgradeSelector": {
+      "min": 0,
+      "max": 15,
+      "step": 1,
+      "note": "UI上の選択段階。攻撃力は現時点で概算式。"
+    }
   },
   "rules": {
     "rollThresholdsPercent": {
