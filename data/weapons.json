@@ -2,10 +2,10 @@
   "meta": {
     "game": "Dark Souls Remastered",
     "schemaVersion": "1.0",
-    "catalogVersion": "0.4.0",
-    "dataPolicy": "既存v0.3.0データを移行。未検証値は確定値として扱わない。"
+    "catalogVersion": "0.4.1",
+    "dataPolicy": "既存7件は旧概算値。追加28件はWiki参照の基礎攻撃力・重量・要求・補正。強化段階別ARは未検証。"
   },
-  "description": "全武器を武器種別で分割せず一元管理する。強化派生データは検証後に追加。",
+  "description": "武器カタログを拡充。通常武器・弓・拳・短剣・斧・大槌の初回追加データを収録。強化派生別数値は検証後に追加。",
   "weapons": [
     {
       "id": "longsword",
@@ -139,6 +139,650 @@
       "reqDex": 12,
       "dataStatus": "legacy_approximation",
       "sourceNote": "v0.3.0既存データを移行。重量・要求値・補正・攻撃力は今後、武器個別資料と照合して検証する。攻撃力は現行簡易計算用。",
+      "upgradePaths": {
+        "standard": {
+          "maxLevel": 15,
+          "attackValues": null,
+          "status": "not_verified"
+        }
+      }
+    },
+    {
+      "id": "battle_axe",
+      "name": "バトルアクス",
+      "type": "斧",
+      "weight": 4.0,
+      "attack": 95,
+      "str": "C",
+      "dex": "D",
+      "reqStr": 12,
+      "reqDex": 8,
+      "reqInt": 0,
+      "reqFaith": 0,
+      "durability": null,
+      "dataStatus": "wiki_reference_base_damage",
+      "sourceNote": "基礎攻撃力・重量・能力要求・補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。強化後AR・派生値・一部固有補正は未収録。弓は矢の種類と距離で実ダメージが変化。",
+      "upgradePaths": {
+        "standard": {
+          "maxLevel": 15,
+          "attackValues": null,
+          "status": "not_verified"
+        }
+      }
+    },
+    {
+      "id": "butcher_knife",
+      "name": "肉断ち包丁",
+      "type": "斧",
+      "weight": 10.0,
+      "attack": 90,
+      "str": "B",
+      "dex": "なし",
+      "reqStr": 24,
+      "reqDex": 0,
+      "reqInt": 0,
+      "reqFaith": 0,
+      "durability": null,
+      "dataStatus": "wiki_reference_base_damage",
+      "sourceNote": "基礎攻撃力・重量・能力要求・補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。強化後AR・派生値・一部固有補正は未収録。弓は矢の種類と距離で実ダメージが変化。",
+      "upgradePaths": {
+        "standard": {
+          "maxLevel": 15,
+          "attackValues": null,
+          "status": "not_verified"
+        }
+      }
+    },
+    {
+      "id": "crescent_axe",
+      "name": "三日月斧",
+      "type": "斧",
+      "weight": 7.0,
+      "attack": 115,
+      "str": "D",
+      "dex": "D",
+      "reqStr": 18,
+      "reqDex": 12,
+      "reqInt": 0,
+      "reqFaith": 16,
+      "durability": null,
+      "dataStatus": "wiki_reference_base_damage",
+      "sourceNote": "基礎攻撃力・重量・能力要求・補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。強化後AR・派生値・一部固有補正は未収録。弓は矢の種類と距離で実ダメージが変化。",
+      "upgradePaths": {
+        "standard": {
+          "maxLevel": 15,
+          "attackValues": null,
+          "status": "not_verified"
+        }
+      }
+    },
+    {
+      "id": "gargoyle_tail_axe",
+      "name": "ガーゴイルの尾斧",
+      "type": "斧",
+      "weight": 5.0,
+      "attack": 93,
+      "str": "D",
+      "dex": "C",
+      "reqStr": 14,
+      "reqDex": 14,
+      "reqInt": 0,
+      "reqFaith": 0,
+      "durability": null,
+      "dataStatus": "wiki_reference_base_damage",
+      "sourceNote": "基礎攻撃力・重量・能力要求・補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。強化後AR・派生値・一部固有補正は未収録。弓は矢の種類と距離で実ダメージが変化。",
+      "upgradePaths": {
+        "standard": {
+          "maxLevel": 15,
+          "attackValues": null,
+          "status": "not_verified"
+        }
+      }
+    },
+    {
+      "id": "hand_axe",
+      "name": "ハンドアクス",
+      "type": "斧",
+      "weight": 2.0,
+      "attack": 80,
+      "str": "C",
+      "dex": "D",
+      "reqStr": 8,
+      "reqDex": 8,
+      "reqInt": 0,
+      "reqFaith": 0,
+      "durability": null,
+      "dataStatus": "wiki_reference_base_damage",
+      "sourceNote": "基礎攻撃力・重量・能力要求・補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。強化後AR・派生値・一部固有補正は未収録。弓は矢の種類と距離で実ダメージが変化。",
+      "upgradePaths": {
+        "standard": {
+          "maxLevel": 15,
+          "attackValues": null,
+          "status": "not_verified"
+        }
+      }
+    },
+    {
+      "id": "black_bow_pharis",
+      "name": "ファリスの黒弓",
+      "type": "弓",
+      "weight": 1.0,
+      "attack": 34,
+      "str": "E",
+      "dex": "S",
+      "reqStr": 9,
+      "reqDex": 18,
+      "reqInt": 0,
+      "reqFaith": 0,
+      "durability": null,
+      "dataStatus": "wiki_reference_base_damage",
+      "sourceNote": "基礎攻撃力・重量・能力要求・補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。強化後AR・派生値・一部固有補正は未収録。弓は矢の種類と距離で実ダメージが変化。",
+      "upgradePaths": {
+        "standard": {
+          "maxLevel": 15,
+          "attackValues": null,
+          "status": "not_verified"
+        }
+      }
+    },
+    {
+      "id": "composite_bow",
+      "name": "コンポジットボウ",
+      "type": "弓",
+      "weight": 1.0,
+      "attack": 55,
+      "str": "C",
+      "dex": "C",
+      "reqStr": 11,
+      "reqDex": 12,
+      "reqInt": 0,
+      "reqFaith": 0,
+      "durability": null,
+      "dataStatus": "wiki_reference_base_damage",
+      "sourceNote": "基礎攻撃力・重量・能力要求・補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。強化後AR・派生値・一部固有補正は未収録。弓は矢の種類と距離で実ダメージが変化。",
+      "upgradePaths": {
+        "standard": {
+          "maxLevel": 15,
+          "attackValues": null,
+          "status": "not_verified"
+        }
+      }
+    },
+    {
+      "id": "darkmoon_bow",
+      "name": "暗月の弓",
+      "type": "弓",
+      "weight": 1.0,
+      "attack": 85,
+      "str": "E",
+      "dex": "D",
+      "reqStr": 7,
+      "reqDex": 16,
+      "reqInt": 0,
+      "reqFaith": 16,
+      "durability": null,
+      "dataStatus": "wiki_reference_base_damage",
+      "sourceNote": "基礎攻撃力・重量・能力要求・補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。強化後AR・派生値・一部固有補正は未収録。弓は矢の種類と距離で実ダメージが変化。",
+      "upgradePaths": {
+        "standard": {
+          "maxLevel": 15,
+          "attackValues": null,
+          "status": "not_verified"
+        }
+      }
+    },
+    {
+      "id": "longbow",
+      "name": "ロングボウ",
+      "type": "弓",
+      "weight": 1.0,
+      "attack": 36,
+      "str": "D",
+      "dex": "A",
+      "reqStr": 9,
+      "reqDex": 14,
+      "reqInt": 0,
+      "reqFaith": 0,
+      "durability": null,
+      "dataStatus": "wiki_reference_base_damage",
+      "sourceNote": "基礎攻撃力・重量・能力要求・補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。強化後AR・派生値・一部固有補正は未収録。弓は矢の種類と距離で実ダメージが変化。",
+      "upgradePaths": {
+        "standard": {
+          "maxLevel": 15,
+          "attackValues": null,
+          "status": "not_verified"
+        }
+      }
+    },
+    {
+      "id": "shortbow",
+      "name": "ショートボウ",
+      "type": "弓",
+      "weight": 0.5,
+      "attack": 31,
+      "str": "D",
+      "dex": "A",
+      "reqStr": 7,
+      "reqDex": 12,
+      "reqInt": 0,
+      "reqFaith": 0,
+      "durability": null,
+      "dataStatus": "wiki_reference_base_damage",
+      "sourceNote": "基礎攻撃力・重量・能力要求・補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。強化後AR・派生値・一部固有補正は未収録。弓は矢の種類と距離で実ダメージが変化。",
+      "upgradePaths": {
+        "standard": {
+          "maxLevel": 15,
+          "attackValues": null,
+          "status": "not_verified"
+        }
+      }
+    },
+    {
+      "id": "bandits_knife",
+      "name": "盗賊の短刀",
+      "type": "短剣",
+      "weight": 1.0,
+      "attack": 56,
+      "str": "E",
+      "dex": "B",
+      "reqStr": 6,
+      "reqDex": 12,
+      "reqInt": 0,
+      "reqFaith": 0,
+      "durability": null,
+      "dataStatus": "wiki_reference_base_damage",
+      "sourceNote": "基礎攻撃力・重量・能力要求・補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。強化後AR・派生値・一部固有補正は未収録。弓は矢の種類と距離で実ダメージが変化。",
+      "upgradePaths": {
+        "standard": {
+          "maxLevel": 15,
+          "attackValues": null,
+          "status": "not_verified"
+        }
+      }
+    },
+    {
+      "id": "dagger",
+      "name": "ダガー",
+      "type": "短剣",
+      "weight": 0.5,
+      "attack": 56,
+      "str": "E",
+      "dex": "B",
+      "reqStr": 5,
+      "reqDex": 8,
+      "reqInt": 0,
+      "reqFaith": 0,
+      "durability": null,
+      "dataStatus": "wiki_reference_base_damage",
+      "sourceNote": "基礎攻撃力・重量・能力要求・補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。強化後AR・派生値・一部固有補正は未収録。弓は矢の種類と距離で実ダメージが変化。",
+      "upgradePaths": {
+        "standard": {
+          "maxLevel": 15,
+          "attackValues": null,
+          "status": "not_verified"
+        }
+      }
+    },
+    {
+      "id": "dark_silver_tracer",
+      "name": "銀騎士の短刀",
+      "type": "短剣",
+      "weight": 1.0,
+      "attack": 75,
+      "str": "E",
+      "dex": "S",
+      "reqStr": 6,
+      "reqDex": 25,
+      "reqInt": 0,
+      "reqFaith": 0,
+      "durability": null,
+      "dataStatus": "wiki_reference_base_damage",
+      "sourceNote": "基礎攻撃力・重量・能力要求・補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。強化後AR・派生値・一部固有補正は未収録。弓は矢の種類と距離で実ダメージが変化。",
+      "upgradePaths": {
+        "standard": {
+          "maxLevel": 15,
+          "attackValues": null,
+          "status": "not_verified"
+        }
+      }
+    },
+    {
+      "id": "ghost_blade",
+      "name": "ゴーストブレード",
+      "type": "短剣",
+      "weight": 0.5,
+      "attack": 110,
+      "str": "E",
+      "dex": "なし",
+      "reqStr": 5,
+      "reqDex": 0,
+      "reqInt": 0,
+      "reqFaith": 0,
+      "durability": null,
+      "dataStatus": "wiki_reference_base_damage",
+      "sourceNote": "基礎攻撃力・重量・能力要求・補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。強化後AR・派生値・一部固有補正は未収録。弓は矢の種類と距離で実ダメージが変化。",
+      "upgradePaths": {
+        "standard": {
+          "maxLevel": 15,
+          "attackValues": null,
+          "status": "not_verified"
+        }
+      }
+    },
+    {
+      "id": "parrying_dagger",
+      "name": "パリングダガー",
+      "type": "短剣",
+      "weight": 0.5,
+      "attack": 54,
+      "str": "E",
+      "dex": "B",
+      "reqStr": 5,
+      "reqDex": 14,
+      "reqInt": 0,
+      "reqFaith": 0,
+      "durability": null,
+      "dataStatus": "wiki_reference_base_damage",
+      "sourceNote": "基礎攻撃力・重量・能力要求・補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。強化後AR・派生値・一部固有補正は未収録。弓は矢の種類と距離で実ダメージが変化。",
+      "upgradePaths": {
+        "standard": {
+          "maxLevel": 15,
+          "attackValues": null,
+          "status": "not_verified"
+        }
+      }
+    },
+    {
+      "id": "priscillas_dagger",
+      "name": "プリシラの短剣",
+      "type": "短剣",
+      "weight": 1.0,
+      "attack": 80,
+      "str": "なし",
+      "dex": "A",
+      "reqStr": 6,
+      "reqDex": 20,
+      "reqInt": 0,
+      "reqFaith": 0,
+      "durability": null,
+      "dataStatus": "wiki_reference_base_damage",
+      "sourceNote": "基礎攻撃力・重量・能力要求・補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。強化後AR・派生値・一部固有補正は未収録。弓は矢の種類と距離で実ダメージが変化。",
+      "upgradePaths": {
+        "standard": {
+          "maxLevel": 15,
+          "attackValues": null,
+          "status": "not_verified"
+        }
+      }
+    },
+    {
+      "id": "caestus",
+      "name": "セスタス",
+      "type": "拳",
+      "weight": 0.5,
+      "attack": 66,
+      "str": "C",
+      "dex": "C",
+      "reqStr": 5,
+      "reqDex": 8,
+      "reqInt": 0,
+      "reqFaith": 0,
+      "durability": null,
+      "dataStatus": "wiki_reference_base_damage",
+      "sourceNote": "基礎攻撃力・重量・能力要求・補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。強化後AR・派生値・一部固有補正は未収録。弓は矢の種類と距離で実ダメージが変化。",
+      "upgradePaths": {
+        "standard": {
+          "maxLevel": 15,
+          "attackValues": null,
+          "status": "not_verified"
+        }
+      }
+    },
+    {
+      "id": "claw",
+      "name": "かぎ爪",
+      "type": "拳",
+      "weight": 1.0,
+      "attack": 72,
+      "str": "E",
+      "dex": "B",
+      "reqStr": 6,
+      "reqDex": 14,
+      "reqInt": 0,
+      "reqFaith": 0,
+      "durability": null,
+      "dataStatus": "wiki_reference_base_damage",
+      "sourceNote": "基礎攻撃力・重量・能力要求・補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。強化後AR・派生値・一部固有補正は未収録。弓は矢の種類と距離で実ダメージが変化。",
+      "upgradePaths": {
+        "standard": {
+          "maxLevel": 15,
+          "attackValues": null,
+          "status": "not_verified"
+        }
+      }
+    },
+    {
+      "id": "dark_hand",
+      "name": "ダークハンド",
+      "type": "拳",
+      "weight": 0.5,
+      "attack": 200,
+      "str": "なし",
+      "dex": "なし",
+      "reqStr": 0,
+      "reqDex": 0,
+      "reqInt": 0,
+      "reqFaith": 0,
+      "durability": null,
+      "dataStatus": "wiki_reference_base_damage",
+      "sourceNote": "基礎攻撃力・重量・能力要求・補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。強化後AR・派生値・一部固有補正は未収録。弓は矢の種類と距離で実ダメージが変化。",
+      "upgradePaths": {
+        "standard": {
+          "maxLevel": 15,
+          "attackValues": null,
+          "status": "not_verified"
+        }
+      }
+    },
+    {
+      "id": "black_knight_greataxe",
+      "name": "黒騎士の大斧",
+      "type": "大斧",
+      "weight": 16.0,
+      "attack": 229,
+      "str": "B",
+      "dex": "E",
+      "reqStr": 36,
+      "reqDex": 18,
+      "reqInt": 0,
+      "reqFaith": 0,
+      "durability": null,
+      "dataStatus": "wiki_reference_base_damage",
+      "sourceNote": "基礎攻撃力・重量・能力要求・補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。強化後AR・派生値・一部固有補正は未収録。弓は矢の種類と距離で実ダメージが変化。",
+      "upgradePaths": {
+        "standard": {
+          "maxLevel": 15,
+          "attackValues": null,
+          "status": "not_verified"
+        }
+      }
+    },
+    {
+      "id": "demons_greataxe",
+      "name": "デーモンの大斧",
+      "type": "大斧",
+      "weight": 22.0,
+      "attack": 114,
+      "str": "A",
+      "dex": "なし",
+      "reqStr": 46,
+      "reqDex": 0,
+      "reqInt": 0,
+      "reqFaith": 0,
+      "durability": null,
+      "dataStatus": "wiki_reference_base_damage",
+      "sourceNote": "基礎攻撃力・重量・能力要求・補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。強化後AR・派生値・一部固有補正は未収録。弓は矢の種類と距離で実ダメージが変化。",
+      "upgradePaths": {
+        "standard": {
+          "maxLevel": 15,
+          "attackValues": null,
+          "status": "not_verified"
+        }
+      }
+    },
+    {
+      "id": "dragon_king_greataxe",
+      "name": "竜王の大斧",
+      "type": "大斧",
+      "weight": 24.0,
+      "attack": 380,
+      "str": "なし",
+      "dex": "なし",
+      "reqStr": 50,
+      "reqDex": 8,
+      "reqInt": 0,
+      "reqFaith": 0,
+      "durability": null,
+      "dataStatus": "wiki_reference_base_damage",
+      "sourceNote": "基礎攻撃力・重量・能力要求・補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。強化後AR・派生値・一部固有補正は未収録。弓は矢の種類と距離で実ダメージが変化。",
+      "upgradePaths": {
+        "standard": {
+          "maxLevel": 15,
+          "attackValues": null,
+          "status": "not_verified"
+        }
+      }
+    },
+    {
+      "id": "greataxe",
+      "name": "グレートアクス",
+      "type": "大斧",
+      "weight": 14.0,
+      "attack": 140,
+      "str": "C",
+      "dex": "E",
+      "reqStr": 32,
+      "reqDex": 8,
+      "reqInt": 0,
+      "reqFaith": 0,
+      "durability": null,
+      "dataStatus": "wiki_reference_base_damage",
+      "sourceNote": "基礎攻撃力・重量・能力要求・補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。強化後AR・派生値・一部固有補正は未収録。弓は矢の種類と距離で実ダメージが変化。",
+      "upgradePaths": {
+        "standard": {
+          "maxLevel": 15,
+          "attackValues": null,
+          "status": "not_verified"
+        }
+      }
+    },
+    {
+      "id": "stone_greataxe",
+      "name": "石の大斧",
+      "type": "大斧",
+      "weight": 24.0,
+      "attack": 190,
+      "str": "B",
+      "dex": "E",
+      "reqStr": 48,
+      "reqDex": 10,
+      "reqInt": 0,
+      "reqFaith": 0,
+      "durability": null,
+      "dataStatus": "wiki_reference_base_damage",
+      "sourceNote": "基礎攻撃力・重量・能力要求・補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。強化後AR・派生値・一部固有補正は未収録。弓は矢の種類と距離で実ダメージが変化。",
+      "upgradePaths": {
+        "standard": {
+          "maxLevel": 15,
+          "attackValues": null,
+          "status": "not_verified"
+        }
+      }
+    },
+    {
+      "id": "demons_great_hammer",
+      "name": "デーモンの大槌",
+      "type": "大槌",
+      "weight": 22.0,
+      "attack": 138,
+      "str": "B",
+      "dex": "なし",
+      "reqStr": 46,
+      "reqDex": 0,
+      "reqInt": 0,
+      "reqFaith": 0,
+      "durability": null,
+      "dataStatus": "wiki_reference_base_damage",
+      "sourceNote": "基礎攻撃力・重量・能力要求・補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。強化後AR・派生値・一部固有補正は未収録。弓は矢の種類と距離で実ダメージが変化。",
+      "upgradePaths": {
+        "standard": {
+          "maxLevel": 15,
+          "attackValues": null,
+          "status": "not_verified"
+        }
+      }
+    },
+    {
+      "id": "dragon_tooth",
+      "name": "竜王の大牙",
+      "type": "大槌",
+      "weight": 18.0,
+      "attack": 290,
+      "str": "D",
+      "dex": "なし",
+      "reqStr": 40,
+      "reqDex": 0,
+      "reqInt": 0,
+      "reqFaith": 0,
+      "durability": null,
+      "dataStatus": "wiki_reference_base_damage",
+      "sourceNote": "基礎攻撃力・重量・能力要求・補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。強化後AR・派生値・一部固有補正は未収録。弓は矢の種類と距離で実ダメージが変化。",
+      "upgradePaths": {
+        "standard": {
+          "maxLevel": 15,
+          "attackValues": null,
+          "status": "not_verified"
+        }
+      }
+    },
+    {
+      "id": "grant",
+      "name": "グラント",
+      "type": "大槌",
+      "weight": 24.0,
+      "attack": 130,
+      "str": "B",
+      "dex": "なし",
+      "reqStr": 50,
+      "reqDex": 0,
+      "reqInt": 0,
+      "reqFaith": 30,
+      "durability": null,
+      "dataStatus": "wiki_reference_base_damage",
+      "sourceNote": "基礎攻撃力・重量・能力要求・補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。強化後AR・派生値・一部固有補正は未収録。弓は矢の種類と距離で実ダメージが変化。",
+      "upgradePaths": {
+        "standard": {
+          "maxLevel": 15,
+          "attackValues": null,
+          "status": "not_verified"
+        }
+      }
+    },
+    {
+      "id": "large_club",
+      "name": "ラージクラブ",
+      "type": "大槌",
+      "weight": 11.0,
+      "attack": 120,
+      "str": "A",
+      "dex": "なし",
+      "reqStr": 26,
+      "reqDex": 0,
+      "reqInt": 0,
+      "reqFaith": 0,
+      "durability": null,
+      "dataStatus": "wiki_reference_base_damage",
+      "sourceNote": "基礎攻撃力・重量・能力要求・補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。強化後AR・派生値・一部固有補正は未収録。弓は矢の種類と距離で実ダメージが変化。",
       "upgradePaths": {
         "standard": {
           "maxLevel": 15,
