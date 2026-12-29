@@ -2,10 +2,10 @@
   "meta": {
     "game": "Dark Souls Remastered",
     "schemaVersion": "1.0",
-    "catalogVersion": "0.4.1",
-    "dataPolicy": "既存7件は旧概算値。追加28件はWiki参照の基礎攻撃力・重量・要求・補正。強化段階別ARは未検証。"
+    "catalogVersion": "0.5.0",
+    "dataPolicy": "v0.4.2の35件を維持し、Wikidot Weapons tabview掲載値を参照できた武器を追加。旧7件は未検証の概算値。追加データは基礎攻撃力・重量・要求値・補正を収録。強化後ARは未収録。"
   },
-  "description": "武器カタログを拡充。通常武器・弓・拳・短剣・斧・大槌の初回追加データを収録。強化派生別数値は検証後に追加。",
+  "description": "武器カタログを拡充。複数武器種の基礎データを追加。攻撃力の属性別値・重量・必要能力値・能力補正を保持し、強化段階別ARは検証後に追加。",
   "weapons": [
     {
       "id": "longsword",
@@ -18,7 +18,7 @@
       "reqStr": 10,
       "reqDex": 10,
       "dataStatus": "legacy_approximation",
-      "sourceNote": "v0.3.0既存データを移行。重量・要求値・補正・攻撃力は今後、武器個別資料と照合して検証する。攻撃力は現行簡易計算用。",
+      "sourceNote": "v0.3.0から引き継いだ旧データ。攻撃力・重量・要求値・補正は未検証の概算値であり、確定データとして使用しない。",
       "upgradePaths": {
         "standard": {
           "maxLevel": 15,
@@ -38,7 +38,7 @@
       "reqStr": 14,
       "reqDex": 14,
       "dataStatus": "legacy_approximation",
-      "sourceNote": "v0.3.0既存データを移行。重量・要求値・補正・攻撃力は今後、武器個別資料と照合して検証する。攻撃力は現行簡易計算用。",
+      "sourceNote": "v0.3.0から引き継いだ旧データ。攻撃力・重量・要求値・補正は未検証の概算値であり、確定データとして使用しない。",
       "upgradePaths": {
         "standard": {
           "maxLevel": 15,
@@ -58,7 +58,7 @@
       "reqStr": 16,
       "reqDex": 10,
       "dataStatus": "legacy_approximation",
-      "sourceNote": "v0.3.0既存データを移行。重量・要求値・補正・攻撃力は今後、武器個別資料と照合して検証する。攻撃力は現行簡易計算用。",
+      "sourceNote": "v0.3.0から引き継いだ旧データ。攻撃力・重量・要求値・補正は未検証の概算値であり、確定データとして使用しない。",
       "upgradePaths": {
         "standard": {
           "maxLevel": 15,
@@ -78,7 +78,7 @@
       "reqStr": 24,
       "reqDex": 10,
       "dataStatus": "legacy_approximation",
-      "sourceNote": "v0.3.0既存データを移行。重量・要求値・補正・攻撃力は今後、武器個別資料と照合して検証する。攻撃力は現行簡易計算用。",
+      "sourceNote": "v0.3.0から引き継いだ旧データ。攻撃力・重量・要求値・補正は未検証の概算値であり、確定データとして使用しない。",
       "upgradePaths": {
         "standard": {
           "maxLevel": 15,
@@ -98,7 +98,7 @@
       "reqStr": 28,
       "reqDex": 0,
       "dataStatus": "legacy_approximation",
-      "sourceNote": "v0.3.0既存データを移行。重量・要求値・補正・攻撃力は今後、武器個別資料と照合して検証する。攻撃力は現行簡易計算用。",
+      "sourceNote": "v0.3.0から引き継いだ旧データ。攻撃力・重量・要求値・補正は未検証の概算値であり、確定データとして使用しない。",
       "upgradePaths": {
         "standard": {
           "maxLevel": 15,
@@ -118,7 +118,7 @@
       "reqStr": 28,
       "reqDex": 13,
       "dataStatus": "legacy_approximation",
-      "sourceNote": "v0.3.0既存データを移行。重量・要求値・補正・攻撃力は今後、武器個別資料と照合して検証する。攻撃力は現行簡易計算用。",
+      "sourceNote": "v0.3.0から引き継いだ旧データ。攻撃力・重量・要求値・補正は未検証の概算値であり、確定データとして使用しない。",
       "upgradePaths": {
         "standard": {
           "maxLevel": 15,
@@ -138,7 +138,7 @@
       "reqStr": 8,
       "reqDex": 12,
       "dataStatus": "legacy_approximation",
-      "sourceNote": "v0.3.0既存データを移行。重量・要求値・補正・攻撃力は今後、武器個別資料と照合して検証する。攻撃力は現行簡易計算用。",
+      "sourceNote": "v0.3.0から引き継いだ旧データ。攻撃力・重量・要求値・補正は未検証の概算値であり、確定データとして使用しない。",
       "upgradePaths": {
         "standard": {
           "maxLevel": 15,
@@ -161,14 +161,15 @@
       "reqFaith": 0,
       "durability": null,
       "dataStatus": "wiki_reference_base_damage",
-      "sourceNote": "基礎攻撃力・重量・能力要求・補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。強化後AR・派生値・一部固有補正は未収録。弓は矢の種類と距離で実ダメージが変化。",
+      "sourceNote": "基礎攻撃力・重量・必要能力値・能力補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。攻撃力は物理/魔法/炎/雷を別フィールドで保持。強化段階別ARは未収録。",
       "upgradePaths": {
         "standard": {
           "maxLevel": 15,
           "attackValues": null,
           "status": "not_verified"
         }
-      }
+      },
+      "sourceUrl": "https://darksouls.wikidot.com/weapons-tabview"
     },
     {
       "id": "butcher_knife",
@@ -184,14 +185,15 @@
       "reqFaith": 0,
       "durability": null,
       "dataStatus": "wiki_reference_base_damage",
-      "sourceNote": "基礎攻撃力・重量・能力要求・補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。強化後AR・派生値・一部固有補正は未収録。弓は矢の種類と距離で実ダメージが変化。",
+      "sourceNote": "基礎攻撃力・重量・必要能力値・能力補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。攻撃力は物理/魔法/炎/雷を別フィールドで保持。強化段階別ARは未収録。",
       "upgradePaths": {
         "standard": {
           "maxLevel": 15,
           "attackValues": null,
           "status": "not_verified"
         }
-      }
+      },
+      "sourceUrl": "https://darksouls.wikidot.com/weapons-tabview"
     },
     {
       "id": "crescent_axe",
@@ -207,14 +209,17 @@
       "reqFaith": 16,
       "durability": null,
       "dataStatus": "wiki_reference_base_damage",
-      "sourceNote": "基礎攻撃力・重量・能力要求・補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。強化後AR・派生値・一部固有補正は未収録。弓は矢の種類と距離で実ダメージが変化。",
+      "sourceNote": "基礎攻撃力・重量・必要能力値・能力補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。攻撃力は物理/魔法/炎/雷を別フィールドで保持。強化段階別ARは未収録。",
       "upgradePaths": {
         "standard": {
           "maxLevel": 15,
           "attackValues": null,
           "status": "not_verified"
         }
-      }
+      },
+      "magicAttack": 115,
+      "specialNotes": "神聖120",
+      "sourceUrl": "https://darksouls.wikidot.com/weapons-tabview"
     },
     {
       "id": "gargoyle_tail_axe",
@@ -230,14 +235,15 @@
       "reqFaith": 0,
       "durability": null,
       "dataStatus": "wiki_reference_base_damage",
-      "sourceNote": "基礎攻撃力・重量・能力要求・補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。強化後AR・派生値・一部固有補正は未収録。弓は矢の種類と距離で実ダメージが変化。",
+      "sourceNote": "基礎攻撃力・重量・必要能力値・能力補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。攻撃力は物理/魔法/炎/雷を別フィールドで保持。強化段階別ARは未収録。",
       "upgradePaths": {
         "standard": {
           "maxLevel": 15,
           "attackValues": null,
           "status": "not_verified"
         }
-      }
+      },
+      "sourceUrl": "https://darksouls.wikidot.com/weapons-tabview"
     },
     {
       "id": "hand_axe",
@@ -253,14 +259,15 @@
       "reqFaith": 0,
       "durability": null,
       "dataStatus": "wiki_reference_base_damage",
-      "sourceNote": "基礎攻撃力・重量・能力要求・補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。強化後AR・派生値・一部固有補正は未収録。弓は矢の種類と距離で実ダメージが変化。",
+      "sourceNote": "基礎攻撃力・重量・必要能力値・能力補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。攻撃力は物理/魔法/炎/雷を別フィールドで保持。強化段階別ARは未収録。",
       "upgradePaths": {
         "standard": {
           "maxLevel": 15,
           "attackValues": null,
           "status": "not_verified"
         }
-      }
+      },
+      "sourceUrl": "https://darksouls.wikidot.com/weapons-tabview"
     },
     {
       "id": "black_bow_pharis",
@@ -276,14 +283,15 @@
       "reqFaith": 0,
       "durability": null,
       "dataStatus": "wiki_reference_base_damage",
-      "sourceNote": "基礎攻撃力・重量・能力要求・補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。強化後AR・派生値・一部固有補正は未収録。弓は矢の種類と距離で実ダメージが変化。",
+      "sourceNote": "基礎攻撃力・重量・必要能力値・能力補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。攻撃力は物理/魔法/炎/雷を別フィールドで保持。強化段階別ARは未収録。",
       "upgradePaths": {
         "standard": {
           "maxLevel": 15,
           "attackValues": null,
           "status": "not_verified"
         }
-      }
+      },
+      "sourceUrl": "https://darksouls.wikidot.com/weapons-tabview"
     },
     {
       "id": "composite_bow",
@@ -299,14 +307,15 @@
       "reqFaith": 0,
       "durability": null,
       "dataStatus": "wiki_reference_base_damage",
-      "sourceNote": "基礎攻撃力・重量・能力要求・補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。強化後AR・派生値・一部固有補正は未収録。弓は矢の種類と距離で実ダメージが変化。",
+      "sourceNote": "基礎攻撃力・重量・必要能力値・能力補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。攻撃力は物理/魔法/炎/雷を別フィールドで保持。強化段階別ARは未収録。",
       "upgradePaths": {
         "standard": {
           "maxLevel": 15,
           "attackValues": null,
           "status": "not_verified"
         }
-      }
+      },
+      "sourceUrl": "https://darksouls.wikidot.com/weapons-tabview"
     },
     {
       "id": "darkmoon_bow",
@@ -322,14 +331,16 @@
       "reqFaith": 16,
       "durability": null,
       "dataStatus": "wiki_reference_base_damage",
-      "sourceNote": "基礎攻撃力・重量・能力要求・補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。強化後AR・派生値・一部固有補正は未収録。弓は矢の種類と距離で実ダメージが変化。",
+      "sourceNote": "基礎攻撃力・重量・必要能力値・能力補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。攻撃力は物理/魔法/炎/雷を別フィールドで保持。強化段階別ARは未収録。",
       "upgradePaths": {
         "standard": {
           "maxLevel": 15,
           "attackValues": null,
           "status": "not_verified"
         }
-      }
+      },
+      "magicAttack": 85,
+      "sourceUrl": "https://darksouls.wikidot.com/weapons-tabview"
     },
     {
       "id": "longbow",
@@ -345,14 +356,15 @@
       "reqFaith": 0,
       "durability": null,
       "dataStatus": "wiki_reference_base_damage",
-      "sourceNote": "基礎攻撃力・重量・能力要求・補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。強化後AR・派生値・一部固有補正は未収録。弓は矢の種類と距離で実ダメージが変化。",
+      "sourceNote": "基礎攻撃力・重量・必要能力値・能力補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。攻撃力は物理/魔法/炎/雷を別フィールドで保持。強化段階別ARは未収録。",
       "upgradePaths": {
         "standard": {
           "maxLevel": 15,
           "attackValues": null,
           "status": "not_verified"
         }
-      }
+      },
+      "sourceUrl": "https://darksouls.wikidot.com/weapons-tabview"
     },
     {
       "id": "shortbow",
@@ -368,14 +380,15 @@
       "reqFaith": 0,
       "durability": null,
       "dataStatus": "wiki_reference_base_damage",
-      "sourceNote": "基礎攻撃力・重量・能力要求・補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。強化後AR・派生値・一部固有補正は未収録。弓は矢の種類と距離で実ダメージが変化。",
+      "sourceNote": "基礎攻撃力・重量・必要能力値・能力補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。攻撃力は物理/魔法/炎/雷を別フィールドで保持。強化段階別ARは未収録。",
       "upgradePaths": {
         "standard": {
           "maxLevel": 15,
           "attackValues": null,
           "status": "not_verified"
         }
-      }
+      },
+      "sourceUrl": "https://darksouls.wikidot.com/weapons-tabview"
     },
     {
       "id": "bandits_knife",
@@ -391,14 +404,15 @@
       "reqFaith": 0,
       "durability": null,
       "dataStatus": "wiki_reference_base_damage",
-      "sourceNote": "基礎攻撃力・重量・能力要求・補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。強化後AR・派生値・一部固有補正は未収録。弓は矢の種類と距離で実ダメージが変化。",
+      "sourceNote": "基礎攻撃力・重量・必要能力値・能力補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。攻撃力は物理/魔法/炎/雷を別フィールドで保持。強化段階別ARは未収録。",
       "upgradePaths": {
         "standard": {
           "maxLevel": 15,
           "attackValues": null,
           "status": "not_verified"
         }
-      }
+      },
+      "sourceUrl": "https://darksouls.wikidot.com/weapons-tabview"
     },
     {
       "id": "dagger",
@@ -414,18 +428,19 @@
       "reqFaith": 0,
       "durability": null,
       "dataStatus": "wiki_reference_base_damage",
-      "sourceNote": "基礎攻撃力・重量・能力要求・補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。強化後AR・派生値・一部固有補正は未収録。弓は矢の種類と距離で実ダメージが変化。",
+      "sourceNote": "基礎攻撃力・重量・必要能力値・能力補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。攻撃力は物理/魔法/炎/雷を別フィールドで保持。強化段階別ARは未収録。",
       "upgradePaths": {
         "standard": {
           "maxLevel": 15,
           "attackValues": null,
           "status": "not_verified"
         }
-      }
+      },
+      "sourceUrl": "https://darksouls.wikidot.com/weapons-tabview"
     },
     {
       "id": "dark_silver_tracer",
-      "name": "銀騎士の短刀",
+      "name": "黒銀のトレーサー",
       "type": "短剣",
       "weight": 1.0,
       "attack": 75,
@@ -437,14 +452,15 @@
       "reqFaith": 0,
       "durability": null,
       "dataStatus": "wiki_reference_base_damage",
-      "sourceNote": "基礎攻撃力・重量・能力要求・補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。強化後AR・派生値・一部固有補正は未収録。弓は矢の種類と距離で実ダメージが変化。",
+      "sourceNote": "基礎攻撃力・重量・必要能力値・能力補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。攻撃力は物理/魔法/炎/雷を別フィールドで保持。強化段階別ARは未収録。",
       "upgradePaths": {
         "standard": {
           "maxLevel": 15,
           "attackValues": null,
           "status": "not_verified"
         }
-      }
+      },
+      "sourceUrl": "https://darksouls.wikidot.com/weapons-tabview"
     },
     {
       "id": "ghost_blade",
@@ -460,14 +476,15 @@
       "reqFaith": 0,
       "durability": null,
       "dataStatus": "wiki_reference_base_damage",
-      "sourceNote": "基礎攻撃力・重量・能力要求・補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。強化後AR・派生値・一部固有補正は未収録。弓は矢の種類と距離で実ダメージが変化。",
+      "sourceNote": "基礎攻撃力・重量・必要能力値・能力補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。攻撃力は物理/魔法/炎/雷を別フィールドで保持。強化段階別ARは未収録。",
       "upgradePaths": {
         "standard": {
           "maxLevel": 15,
           "attackValues": null,
           "status": "not_verified"
         }
-      }
+      },
+      "sourceUrl": "https://darksouls.wikidot.com/weapons-tabview"
     },
     {
       "id": "parrying_dagger",
@@ -483,14 +500,15 @@
       "reqFaith": 0,
       "durability": null,
       "dataStatus": "wiki_reference_base_damage",
-      "sourceNote": "基礎攻撃力・重量・能力要求・補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。強化後AR・派生値・一部固有補正は未収録。弓は矢の種類と距離で実ダメージが変化。",
+      "sourceNote": "基礎攻撃力・重量・必要能力値・能力補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。攻撃力は物理/魔法/炎/雷を別フィールドで保持。強化段階別ARは未収録。",
       "upgradePaths": {
         "standard": {
           "maxLevel": 15,
           "attackValues": null,
           "status": "not_verified"
         }
-      }
+      },
+      "sourceUrl": "https://darksouls.wikidot.com/weapons-tabview"
     },
     {
       "id": "priscillas_dagger",
@@ -506,14 +524,15 @@
       "reqFaith": 0,
       "durability": null,
       "dataStatus": "wiki_reference_base_damage",
-      "sourceNote": "基礎攻撃力・重量・能力要求・補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。強化後AR・派生値・一部固有補正は未収録。弓は矢の種類と距離で実ダメージが変化。",
+      "sourceNote": "基礎攻撃力・重量・必要能力値・能力補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。攻撃力は物理/魔法/炎/雷を別フィールドで保持。強化段階別ARは未収録。",
       "upgradePaths": {
         "standard": {
           "maxLevel": 15,
           "attackValues": null,
           "status": "not_verified"
         }
-      }
+      },
+      "sourceUrl": "https://darksouls.wikidot.com/weapons-tabview"
     },
     {
       "id": "caestus",
@@ -529,14 +548,15 @@
       "reqFaith": 0,
       "durability": null,
       "dataStatus": "wiki_reference_base_damage",
-      "sourceNote": "基礎攻撃力・重量・能力要求・補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。強化後AR・派生値・一部固有補正は未収録。弓は矢の種類と距離で実ダメージが変化。",
+      "sourceNote": "基礎攻撃力・重量・必要能力値・能力補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。攻撃力は物理/魔法/炎/雷を別フィールドで保持。強化段階別ARは未収録。",
       "upgradePaths": {
         "standard": {
           "maxLevel": 15,
           "attackValues": null,
           "status": "not_verified"
         }
-      }
+      },
+      "sourceUrl": "https://darksouls.wikidot.com/weapons-tabview"
     },
     {
       "id": "claw",
@@ -552,14 +572,15 @@
       "reqFaith": 0,
       "durability": null,
       "dataStatus": "wiki_reference_base_damage",
-      "sourceNote": "基礎攻撃力・重量・能力要求・補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。強化後AR・派生値・一部固有補正は未収録。弓は矢の種類と距離で実ダメージが変化。",
+      "sourceNote": "基礎攻撃力・重量・必要能力値・能力補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。攻撃力は物理/魔法/炎/雷を別フィールドで保持。強化段階別ARは未収録。",
       "upgradePaths": {
         "standard": {
           "maxLevel": 15,
           "attackValues": null,
           "status": "not_verified"
         }
-      }
+      },
+      "sourceUrl": "https://darksouls.wikidot.com/weapons-tabview"
     },
     {
       "id": "dark_hand",
@@ -575,14 +596,15 @@
       "reqFaith": 0,
       "durability": null,
       "dataStatus": "wiki_reference_base_damage",
-      "sourceNote": "基礎攻撃力・重量・能力要求・補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。強化後AR・派生値・一部固有補正は未収録。弓は矢の種類と距離で実ダメージが変化。",
+      "sourceNote": "基礎攻撃力・重量・必要能力値・能力補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。攻撃力は物理/魔法/炎/雷を別フィールドで保持。強化段階別ARは未収録。",
       "upgradePaths": {
         "standard": {
           "maxLevel": 15,
           "attackValues": null,
           "status": "not_verified"
         }
-      }
+      },
+      "sourceUrl": "https://darksouls.wikidot.com/weapons-tabview"
     },
     {
       "id": "black_knight_greataxe",
@@ -598,14 +620,15 @@
       "reqFaith": 0,
       "durability": null,
       "dataStatus": "wiki_reference_base_damage",
-      "sourceNote": "基礎攻撃力・重量・能力要求・補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。強化後AR・派生値・一部固有補正は未収録。弓は矢の種類と距離で実ダメージが変化。",
+      "sourceNote": "基礎攻撃力・重量・必要能力値・能力補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。攻撃力は物理/魔法/炎/雷を別フィールドで保持。強化段階別ARは未収録。",
       "upgradePaths": {
         "standard": {
           "maxLevel": 15,
           "attackValues": null,
           "status": "not_verified"
         }
-      }
+      },
+      "sourceUrl": "https://darksouls.wikidot.com/weapons-tabview"
     },
     {
       "id": "demons_greataxe",
@@ -621,14 +644,15 @@
       "reqFaith": 0,
       "durability": null,
       "dataStatus": "wiki_reference_base_damage",
-      "sourceNote": "基礎攻撃力・重量・能力要求・補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。強化後AR・派生値・一部固有補正は未収録。弓は矢の種類と距離で実ダメージが変化。",
+      "sourceNote": "基礎攻撃力・重量・必要能力値・能力補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。攻撃力は物理/魔法/炎/雷を別フィールドで保持。強化段階別ARは未収録。",
       "upgradePaths": {
         "standard": {
           "maxLevel": 15,
           "attackValues": null,
           "status": "not_verified"
         }
-      }
+      },
+      "sourceUrl": "https://darksouls.wikidot.com/weapons-tabview"
     },
     {
       "id": "dragon_king_greataxe",
@@ -644,14 +668,15 @@
       "reqFaith": 0,
       "durability": null,
       "dataStatus": "wiki_reference_base_damage",
-      "sourceNote": "基礎攻撃力・重量・能力要求・補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。強化後AR・派生値・一部固有補正は未収録。弓は矢の種類と距離で実ダメージが変化。",
+      "sourceNote": "基礎攻撃力・重量・必要能力値・能力補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。攻撃力は物理/魔法/炎/雷を別フィールドで保持。強化段階別ARは未収録。",
       "upgradePaths": {
         "standard": {
           "maxLevel": 15,
           "attackValues": null,
           "status": "not_verified"
         }
-      }
+      },
+      "sourceUrl": "https://darksouls.wikidot.com/weapons-tabview"
     },
     {
       "id": "greataxe",
@@ -667,14 +692,15 @@
       "reqFaith": 0,
       "durability": null,
       "dataStatus": "wiki_reference_base_damage",
-      "sourceNote": "基礎攻撃力・重量・能力要求・補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。強化後AR・派生値・一部固有補正は未収録。弓は矢の種類と距離で実ダメージが変化。",
+      "sourceNote": "基礎攻撃力・重量・必要能力値・能力補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。攻撃力は物理/魔法/炎/雷を別フィールドで保持。強化段階別ARは未収録。",
       "upgradePaths": {
         "standard": {
           "maxLevel": 15,
           "attackValues": null,
           "status": "not_verified"
         }
-      }
+      },
+      "sourceUrl": "https://darksouls.wikidot.com/weapons-tabview"
     },
     {
       "id": "stone_greataxe",
@@ -690,14 +716,15 @@
       "reqFaith": 0,
       "durability": null,
       "dataStatus": "wiki_reference_base_damage",
-      "sourceNote": "基礎攻撃力・重量・能力要求・補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。強化後AR・派生値・一部固有補正は未収録。弓は矢の種類と距離で実ダメージが変化。",
+      "sourceNote": "基礎攻撃力・重量・必要能力値・能力補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。攻撃力は物理/魔法/炎/雷を別フィールドで保持。強化段階別ARは未収録。",
       "upgradePaths": {
         "standard": {
           "maxLevel": 15,
           "attackValues": null,
           "status": "not_verified"
         }
-      }
+      },
+      "sourceUrl": "https://darksouls.wikidot.com/weapons-tabview"
     },
     {
       "id": "demons_great_hammer",
@@ -713,14 +740,15 @@
       "reqFaith": 0,
       "durability": null,
       "dataStatus": "wiki_reference_base_damage",
-      "sourceNote": "基礎攻撃力・重量・能力要求・補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。強化後AR・派生値・一部固有補正は未収録。弓は矢の種類と距離で実ダメージが変化。",
+      "sourceNote": "基礎攻撃力・重量・必要能力値・能力補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。攻撃力は物理/魔法/炎/雷を別フィールドで保持。強化段階別ARは未収録。",
       "upgradePaths": {
         "standard": {
           "maxLevel": 15,
           "attackValues": null,
           "status": "not_verified"
         }
-      }
+      },
+      "sourceUrl": "https://darksouls.wikidot.com/weapons-tabview"
     },
     {
       "id": "dragon_tooth",
@@ -736,14 +764,15 @@
       "reqFaith": 0,
       "durability": null,
       "dataStatus": "wiki_reference_base_damage",
-      "sourceNote": "基礎攻撃力・重量・能力要求・補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。強化後AR・派生値・一部固有補正は未収録。弓は矢の種類と距離で実ダメージが変化。",
+      "sourceNote": "基礎攻撃力・重量・必要能力値・能力補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。攻撃力は物理/魔法/炎/雷を別フィールドで保持。強化段階別ARは未収録。",
       "upgradePaths": {
         "standard": {
           "maxLevel": 15,
           "attackValues": null,
           "status": "not_verified"
         }
-      }
+      },
+      "sourceUrl": "https://darksouls.wikidot.com/weapons-tabview"
     },
     {
       "id": "grant",
@@ -759,14 +788,15 @@
       "reqFaith": 30,
       "durability": null,
       "dataStatus": "wiki_reference_base_damage",
-      "sourceNote": "基礎攻撃力・重量・能力要求・補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。強化後AR・派生値・一部固有補正は未収録。弓は矢の種類と距離で実ダメージが変化。",
+      "sourceNote": "基礎攻撃力・重量・必要能力値・能力補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。攻撃力は物理/魔法/炎/雷を別フィールドで保持。強化段階別ARは未収録。",
       "upgradePaths": {
         "standard": {
           "maxLevel": 15,
           "attackValues": null,
           "status": "not_verified"
         }
-      }
+      },
+      "sourceUrl": "https://darksouls.wikidot.com/weapons-tabview"
     },
     {
       "id": "large_club",
@@ -782,7 +812,32 @@
       "reqFaith": 0,
       "durability": null,
       "dataStatus": "wiki_reference_base_damage",
-      "sourceNote": "基礎攻撃力・重量・能力要求・補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。強化後AR・派生値・一部固有補正は未収録。弓は矢の種類と距離で実ダメージが変化。",
+      "sourceNote": "基礎攻撃力・重量・必要能力値・能力補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。攻撃力は物理/魔法/炎/雷を別フィールドで保持。強化段階別ARは未収録。",
+      "upgradePaths": {
+        "standard": {
+          "maxLevel": 15,
+          "attackValues": null,
+          "status": "not_verified"
+        }
+      },
+      "sourceUrl": "https://darksouls.wikidot.com/weapons-tabview"
+    },
+    {
+      "id": "falchion",
+      "name": "ファルシオン",
+      "type": "曲剣",
+      "weight": 2.5,
+      "attack": 82,
+      "str": "E",
+      "dex": "B",
+      "reqStr": 9,
+      "reqDex": 13,
+      "reqInt": 0,
+      "reqFaith": 0,
+      "durability": 160,
+      "dataStatus": "wiki_reference_base_damage",
+      "sourceNote": "基礎攻撃力・重量・必要能力値・能力補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。攻撃力は物理/魔法/炎/雷を別フィールドで保持。強化段階別ARは未収録。",
+      "sourceUrl": "https://darksouls.wikidot.com/weapons-tabview",
       "upgradePaths": {
         "standard": {
           "maxLevel": 15,
@@ -790,6 +845,1362 @@
           "status": "not_verified"
         }
       }
+    },
+    {
+      "id": "gold_tracer",
+      "name": "黄金の残光",
+      "type": "曲剣",
+      "weight": 2.0,
+      "attack": 130,
+      "str": "E",
+      "dex": "A",
+      "reqStr": 9,
+      "reqDex": 25,
+      "reqInt": 0,
+      "reqFaith": 0,
+      "durability": 240,
+      "dataStatus": "wiki_reference_base_damage",
+      "sourceNote": "基礎攻撃力・重量・必要能力値・能力補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。攻撃力は物理/魔法/炎/雷を別フィールドで保持。強化段階別ARは未収録。",
+      "sourceUrl": "https://darksouls.wikidot.com/weapons-tabview",
+      "upgradePaths": {
+        "standard": {
+          "maxLevel": 15,
+          "attackValues": null,
+          "status": "not_verified"
+        }
+      },
+      "specialNotes": "出血300"
+    },
+    {
+      "id": "jagged_ghost_blade",
+      "name": "ギザギザの亡霊刃",
+      "type": "短剣",
+      "weight": 1.5,
+      "attack": 155,
+      "str": "E",
+      "dex": "-",
+      "reqStr": 7,
+      "reqDex": 0,
+      "reqInt": 0,
+      "reqFaith": 0,
+      "durability": 100,
+      "dataStatus": "wiki_reference_base_damage",
+      "sourceNote": "基礎攻撃力・重量・必要能力値・能力補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。攻撃力は物理/魔法/炎/雷を別フィールドで保持。強化段階別ARは未収録。",
+      "sourceUrl": "https://darksouls.wikidot.com/weapons-tabview",
+      "upgradePaths": {
+        "standard": {
+          "maxLevel": 15,
+          "attackValues": null,
+          "status": "not_verified"
+        }
+      },
+      "specialNotes": "出血300。亡霊に攻撃可能"
+    },
+    {
+      "id": "painting_guardian_sword",
+      "name": "絵画守りの曲剣",
+      "type": "曲剣",
+      "weight": 1.5,
+      "attack": 76,
+      "str": "E",
+      "dex": "A",
+      "reqStr": 7,
+      "reqDex": 20,
+      "reqInt": 0,
+      "reqFaith": 0,
+      "durability": 100,
+      "dataStatus": "wiki_reference_base_damage",
+      "sourceNote": "基礎攻撃力・重量・必要能力値・能力補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。攻撃力は物理/魔法/炎/雷を別フィールドで保持。強化段階別ARは未収録。",
+      "sourceUrl": "https://darksouls.wikidot.com/weapons-tabview",
+      "upgradePaths": {
+        "standard": {
+          "maxLevel": 15,
+          "attackValues": null,
+          "status": "not_verified"
+        }
+      },
+      "specialNotes": "出血300"
+    },
+    {
+      "id": "quelaags_furysword",
+      "name": "クラーグの魔剣",
+      "type": "曲剣",
+      "weight": 3.5,
+      "attack": 60,
+      "str": "E",
+      "dex": "B",
+      "reqStr": 11,
+      "reqDex": 13,
+      "reqInt": 0,
+      "reqFaith": 0,
+      "durability": 600,
+      "dataStatus": "wiki_reference_base_damage",
+      "sourceNote": "基礎攻撃力・重量・必要能力値・能力補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。攻撃力は物理/魔法/炎/雷を別フィールドで保持。強化段階別ARは未収録。",
+      "sourceUrl": "https://darksouls.wikidot.com/weapons-tabview",
+      "upgradePaths": {
+        "standard": {
+          "maxLevel": 15,
+          "attackValues": null,
+          "status": "not_verified"
+        }
+      },
+      "fireAttack": 180,
+      "specialNotes": "人間性によって攻撃力が変化"
+    },
+    {
+      "id": "scimitar",
+      "name": "シミター",
+      "type": "曲剣",
+      "weight": 1.5,
+      "attack": 80,
+      "str": "E",
+      "dex": "B",
+      "reqStr": 7,
+      "reqDex": 13,
+      "reqInt": 0,
+      "reqFaith": 0,
+      "durability": 160,
+      "dataStatus": "wiki_reference_base_damage",
+      "sourceNote": "基礎攻撃力・重量・必要能力値・能力補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。攻撃力は物理/魔法/炎/雷を別フィールドで保持。強化段階別ARは未収録。",
+      "sourceUrl": "https://darksouls.wikidot.com/weapons-tabview",
+      "upgradePaths": {
+        "standard": {
+          "maxLevel": 15,
+          "attackValues": null,
+          "status": "not_verified"
+        }
+      }
+    },
+    {
+      "id": "shotel",
+      "name": "ショーテル",
+      "type": "曲剣",
+      "weight": 2.5,
+      "attack": 82,
+      "str": "E",
+      "dex": "C",
+      "reqStr": 9,
+      "reqDex": 14,
+      "reqInt": 0,
+      "reqFaith": 0,
+      "durability": 120,
+      "dataStatus": "wiki_reference_base_damage",
+      "sourceNote": "基礎攻撃力・重量・必要能力値・能力補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。攻撃力は物理/魔法/炎/雷を別フィールドで保持。強化段階別ARは未収録。",
+      "sourceUrl": "https://darksouls.wikidot.com/weapons-tabview",
+      "upgradePaths": {
+        "standard": {
+          "maxLevel": 15,
+          "attackValues": null,
+          "status": "not_verified"
+        }
+      },
+      "specialNotes": "強攻撃は盾を貫通"
+    },
+    {
+      "id": "avelyn",
+      "name": "アヴェリン",
+      "type": "クロスボウ",
+      "weight": 6.0,
+      "attack": 38,
+      "str": "-",
+      "dex": "-",
+      "reqStr": 16,
+      "reqDex": 14,
+      "reqInt": 0,
+      "reqFaith": 0,
+      "durability": 150,
+      "dataStatus": "wiki_reference_base_damage",
+      "sourceNote": "基礎攻撃力・重量・必要能力値・能力補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。攻撃力は物理/魔法/炎/雷を別フィールドで保持。強化段階別ARは未収録。",
+      "sourceUrl": "https://darksouls.wikidot.com/weapons-tabview",
+      "upgradePaths": {
+        "standard": {
+          "maxLevel": 15,
+          "attackValues": null,
+          "status": "not_verified"
+        }
+      },
+      "specialNotes": "一度にボルトを3本発射"
+    },
+    {
+      "id": "heavy_crossbow",
+      "name": "ヘビークロスボウ",
+      "type": "クロスボウ",
+      "weight": 5.0,
+      "attack": 55,
+      "str": "-",
+      "dex": "-",
+      "reqStr": 14,
+      "reqDex": 8,
+      "reqInt": 0,
+      "reqFaith": 0,
+      "durability": 150,
+      "dataStatus": "wiki_reference_base_damage",
+      "sourceNote": "基礎攻撃力・重量・必要能力値・能力補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。攻撃力は物理/魔法/炎/雷を別フィールドで保持。強化段階別ARは未収録。",
+      "sourceUrl": "https://darksouls.wikidot.com/weapons-tabview",
+      "upgradePaths": {
+        "standard": {
+          "maxLevel": 15,
+          "attackValues": null,
+          "status": "not_verified"
+        }
+      }
+    },
+    {
+      "id": "light_crossbow",
+      "name": "ライトクロスボウ",
+      "type": "クロスボウ",
+      "weight": 3.0,
+      "attack": 50,
+      "str": "-",
+      "dex": "-",
+      "reqStr": 10,
+      "reqDex": 8,
+      "reqInt": 0,
+      "reqFaith": 0,
+      "durability": 150,
+      "dataStatus": "wiki_reference_base_damage",
+      "sourceNote": "基礎攻撃力・重量・必要能力値・能力補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。攻撃力は物理/魔法/炎/雷を別フィールドで保持。強化段階別ARは未収録。",
+      "sourceUrl": "https://darksouls.wikidot.com/weapons-tabview",
+      "upgradePaths": {
+        "standard": {
+          "maxLevel": 15,
+          "attackValues": null,
+          "status": "not_verified"
+        }
+      }
+    },
+    {
+      "id": "sniper_crossbow",
+      "name": "スナイパークロス",
+      "type": "クロスボウ",
+      "weight": 8.0,
+      "attack": 52,
+      "str": "-",
+      "dex": "-",
+      "reqStr": 20,
+      "reqDex": 16,
+      "reqInt": 0,
+      "reqFaith": 0,
+      "durability": 150,
+      "dataStatus": "wiki_reference_base_damage",
+      "sourceNote": "基礎攻撃力・重量・必要能力値・能力補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。攻撃力は物理/魔法/炎/雷を別フィールドで保持。強化段階別ARは未収録。",
+      "sourceUrl": "https://darksouls.wikidot.com/weapons-tabview",
+      "upgradePaths": {
+        "standard": {
+          "maxLevel": 15,
+          "attackValues": null,
+          "status": "not_verified"
+        }
+      },
+      "specialNotes": "射程が長い。照準不可"
+    },
+    {
+      "id": "fist",
+      "name": "素手",
+      "type": "拳",
+      "weight": 0,
+      "attack": 20,
+      "str": "-",
+      "dex": "-",
+      "reqStr": 0,
+      "reqDex": 0,
+      "reqInt": 0,
+      "reqFaith": 0,
+      "durability": 0,
+      "dataStatus": "wiki_reference_base_damage",
+      "sourceNote": "基礎攻撃力・重量・必要能力値・能力補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。攻撃力は物理/魔法/炎/雷を別フィールドで保持。強化段階別ARは未収録。",
+      "sourceUrl": "https://darksouls.wikidot.com/weapons-tabview",
+      "upgradePaths": {
+        "standard": {
+          "maxLevel": 15,
+          "attackValues": null,
+          "status": "not_verified"
+        }
+      }
+    },
+    {
+      "id": "dragon_bone_fist",
+      "name": "ドラゴンボーンフィスト",
+      "type": "拳",
+      "weight": 8.0,
+      "attack": 90,
+      "str": "A",
+      "dex": "-",
+      "reqStr": 20,
+      "reqDex": 0,
+      "reqInt": 0,
+      "reqFaith": 0,
+      "durability": 999,
+      "dataStatus": "wiki_reference_base_damage",
+      "sourceNote": "基礎攻撃力・重量・必要能力値・能力補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。攻撃力は物理/魔法/炎/雷を別フィールドで保持。強化段階別ARは未収録。",
+      "sourceUrl": "https://darksouls.wikidot.com/weapons-tabview",
+      "upgradePaths": {
+        "standard": {
+          "maxLevel": 15,
+          "attackValues": null,
+          "status": "not_verified"
+        }
+      },
+      "specialNotes": "アイアンゴーレムの核で作成。魔法・炎防御+15"
+    },
+    {
+      "id": "smoughs_hammer",
+      "name": "スモウハンマー",
+      "type": "大槌",
+      "weight": 28.0,
+      "attack": 300,
+      "str": "D",
+      "dex": "-",
+      "reqStr": 58,
+      "reqDex": 0,
+      "reqInt": 0,
+      "reqFaith": 0,
+      "durability": 600,
+      "dataStatus": "wiki_reference_base_damage",
+      "sourceNote": "基礎攻撃力・重量・必要能力値・能力補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。攻撃力は物理/魔法/炎/雷を別フィールドで保持。強化段階別ARは未収録。",
+      "sourceUrl": "https://darksouls.wikidot.com/weapons-tabview",
+      "upgradePaths": {
+        "standard": {
+          "maxLevel": 15,
+          "attackValues": null,
+          "status": "not_verified"
+        }
+      },
+      "specialNotes": "攻撃命中時HPを10回復"
+    },
+    {
+      "id": "black_knight_halberd",
+      "name": "黒騎士の斧槍",
+      "type": "斧槍",
+      "weight": 14.0,
+      "attack": 245,
+      "str": "D",
+      "dex": "E",
+      "reqStr": 32,
+      "reqDex": 18,
+      "reqInt": 0,
+      "reqFaith": 0,
+      "durability": 300,
+      "dataStatus": "wiki_reference_base_damage",
+      "sourceNote": "基礎攻撃力・重量・必要能力値・能力補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。攻撃力は物理/魔法/炎/雷を別フィールドで保持。強化段階別ARは未収録。",
+      "sourceUrl": "https://darksouls.wikidot.com/weapons-tabview",
+      "upgradePaths": {
+        "standard": {
+          "maxLevel": 15,
+          "attackValues": null,
+          "status": "not_verified"
+        }
+      }
+    },
+    {
+      "id": "gargoyles_halberd",
+      "name": "ガーゴイルの斧槍",
+      "type": "斧槍",
+      "weight": 6.0,
+      "attack": 115,
+      "str": "D",
+      "dex": "D",
+      "reqStr": 16,
+      "reqDex": 12,
+      "reqInt": 0,
+      "reqFaith": 0,
+      "durability": 200,
+      "dataStatus": "wiki_reference_base_damage",
+      "sourceNote": "基礎攻撃力・重量・必要能力値・能力補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。攻撃力は物理/魔法/炎/雷を別フィールドで保持。強化段階別ARは未収録。",
+      "sourceUrl": "https://darksouls.wikidot.com/weapons-tabview",
+      "upgradePaths": {
+        "standard": {
+          "maxLevel": 15,
+          "attackValues": null,
+          "status": "not_verified"
+        }
+      }
+    },
+    {
+      "id": "giants_halberd",
+      "name": "巨人のハルバード",
+      "type": "斧槍",
+      "weight": 16.0,
+      "attack": 140,
+      "str": "D",
+      "dex": "D",
+      "reqStr": 36,
+      "reqDex": 12,
+      "reqInt": 0,
+      "reqFaith": 0,
+      "durability": 300,
+      "dataStatus": "wiki_reference_base_damage",
+      "sourceNote": "基礎攻撃力・重量・必要能力値・能力補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。攻撃力は物理/魔法/炎/雷を別フィールドで保持。強化段階別ARは未収録。",
+      "sourceUrl": "https://darksouls.wikidot.com/weapons-tabview",
+      "upgradePaths": {
+        "standard": {
+          "maxLevel": 15,
+          "attackValues": null,
+          "status": "not_verified"
+        }
+      },
+      "lightningAttack": 135,
+      "specialNotes": "雷属性攻撃力135"
+    },
+    {
+      "id": "great_scythe",
+      "name": "大鎌",
+      "type": "斧槍",
+      "weight": 5.0,
+      "attack": 100,
+      "str": "E",
+      "dex": "B",
+      "reqStr": 14,
+      "reqDex": 14,
+      "reqInt": 0,
+      "reqFaith": 0,
+      "durability": 130,
+      "dataStatus": "wiki_reference_base_damage",
+      "sourceNote": "基礎攻撃力・重量・必要能力値・能力補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。攻撃力は物理/魔法/炎/雷を別フィールドで保持。強化段階別ARは未収録。",
+      "sourceUrl": "https://darksouls.wikidot.com/weapons-tabview",
+      "upgradePaths": {
+        "standard": {
+          "maxLevel": 15,
+          "attackValues": null,
+          "status": "not_verified"
+        }
+      },
+      "specialNotes": "出血300"
+    },
+    {
+      "id": "halberd",
+      "name": "ハルバード",
+      "type": "斧槍",
+      "weight": 6.0,
+      "attack": 110,
+      "str": "D",
+      "dex": "D",
+      "reqStr": 16,
+      "reqDex": 12,
+      "reqInt": 0,
+      "reqFaith": 0,
+      "durability": 200,
+      "dataStatus": "wiki_reference_base_damage",
+      "sourceNote": "基礎攻撃力・重量・必要能力値・能力補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。攻撃力は物理/魔法/炎/雷を別フィールドで保持。強化段階別ARは未収録。",
+      "sourceUrl": "https://darksouls.wikidot.com/weapons-tabview",
+      "upgradePaths": {
+        "standard": {
+          "maxLevel": 15,
+          "attackValues": null,
+          "status": "not_verified"
+        }
+      }
+    },
+    {
+      "id": "lifehunt_scythe",
+      "name": "生命狩りの鎌",
+      "type": "斧槍",
+      "weight": 6.0,
+      "attack": 180,
+      "str": "E",
+      "dex": "B",
+      "reqStr": 16,
+      "reqDex": 14,
+      "reqInt": 0,
+      "reqFaith": 0,
+      "durability": 100,
+      "dataStatus": "wiki_reference_base_damage",
+      "sourceNote": "基礎攻撃力・重量・必要能力値・能力補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。攻撃力は物理/魔法/炎/雷を別フィールドで保持。強化段階別ARは未収録。",
+      "sourceUrl": "https://darksouls.wikidot.com/weapons-tabview",
+      "upgradePaths": {
+        "standard": {
+          "maxLevel": 15,
+          "attackValues": null,
+          "status": "not_verified"
+        }
+      },
+      "specialNotes": "出血500"
+    },
+    {
+      "id": "lucerne",
+      "name": "ルッツエルン",
+      "type": "斧槍",
+      "weight": 5.5,
+      "attack": 110,
+      "str": "D",
+      "dex": "D",
+      "reqStr": 15,
+      "reqDex": 12,
+      "reqInt": 0,
+      "reqFaith": 0,
+      "durability": 200,
+      "dataStatus": "wiki_reference_base_damage",
+      "sourceNote": "基礎攻撃力・重量・必要能力値・能力補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。攻撃力は物理/魔法/炎/雷を別フィールドで保持。強化段階別ARは未収録。",
+      "sourceUrl": "https://darksouls.wikidot.com/weapons-tabview",
+      "upgradePaths": {
+        "standard": {
+          "maxLevel": 15,
+          "attackValues": null,
+          "status": "not_verified"
+        }
+      },
+      "specialNotes": "全攻撃が刺突属性"
+    },
+    {
+      "id": "scythe",
+      "name": "サイズ",
+      "type": "斧槍",
+      "weight": 5.0,
+      "attack": 110,
+      "str": "E",
+      "dex": "C",
+      "reqStr": 14,
+      "reqDex": 12,
+      "reqInt": 0,
+      "reqFaith": 0,
+      "durability": 130,
+      "dataStatus": "wiki_reference_base_damage",
+      "sourceNote": "基礎攻撃力・重量・必要能力値・能力補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。攻撃力は物理/魔法/炎/雷を別フィールドで保持。強化段階別ARは未収録。",
+      "sourceUrl": "https://darksouls.wikidot.com/weapons-tabview",
+      "upgradePaths": {
+        "standard": {
+          "maxLevel": 15,
+          "attackValues": null,
+          "status": "not_verified"
+        }
+      }
+    },
+    {
+      "id": "blacksmith_giant_hammer",
+      "name": "巨人鍛冶屋の木槌",
+      "type": "槌",
+      "weight": 6.0,
+      "attack": 120,
+      "str": "D",
+      "dex": "-",
+      "reqStr": 16,
+      "reqDex": 0,
+      "reqInt": 0,
+      "reqFaith": 0,
+      "durability": 250,
+      "dataStatus": "wiki_reference_base_damage",
+      "sourceNote": "基礎攻撃力・重量・必要能力値・能力補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。攻撃力は物理/魔法/炎/雷を別フィールドで保持。強化段階別ARは未収録。",
+      "sourceUrl": "https://darksouls.wikidot.com/weapons-tabview",
+      "upgradePaths": {
+        "standard": {
+          "maxLevel": 15,
+          "attackValues": null,
+          "status": "not_verified"
+        }
+      },
+      "lightningAttack": 200
+    },
+    {
+      "id": "blacksmith_hammer",
+      "name": "鍛冶屋の槌",
+      "type": "槌",
+      "weight": 5.0,
+      "attack": 87,
+      "str": "C",
+      "dex": "-",
+      "reqStr": 14,
+      "reqDex": 0,
+      "reqInt": 0,
+      "reqFaith": 0,
+      "durability": 250,
+      "dataStatus": "wiki_reference_base_damage",
+      "sourceNote": "基礎攻撃力・重量・必要能力値・能力補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。攻撃力は物理/魔法/炎/雷を別フィールドで保持。強化段階別ARは未収録。",
+      "sourceUrl": "https://darksouls.wikidot.com/weapons-tabview",
+      "upgradePaths": {
+        "standard": {
+          "maxLevel": 15,
+          "attackValues": null,
+          "status": "not_verified"
+        }
+      }
+    },
+    {
+      "id": "club",
+      "name": "クラブ",
+      "type": "槌",
+      "weight": 3.0,
+      "attack": 87,
+      "str": "A",
+      "dex": "-",
+      "reqStr": 10,
+      "reqDex": 0,
+      "reqInt": 0,
+      "reqFaith": 0,
+      "durability": 250,
+      "dataStatus": "wiki_reference_base_damage",
+      "sourceNote": "基礎攻撃力・重量・必要能力値・能力補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。攻撃力は物理/魔法/炎/雷を別フィールドで保持。強化段階別ARは未収録。",
+      "sourceUrl": "https://darksouls.wikidot.com/weapons-tabview",
+      "upgradePaths": {
+        "standard": {
+          "maxLevel": 15,
+          "attackValues": null,
+          "status": "not_verified"
+        }
+      }
+    },
+    {
+      "id": "hammer_of_vamos",
+      "name": "鍛冶屋バモスの槌",
+      "type": "槌",
+      "weight": 5.0,
+      "attack": 115,
+      "str": "C",
+      "dex": "-",
+      "reqStr": 14,
+      "reqDex": 0,
+      "reqInt": 0,
+      "reqFaith": 0,
+      "durability": 250,
+      "dataStatus": "wiki_reference_base_damage",
+      "sourceNote": "基礎攻撃力・重量・必要能力値・能力補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。攻撃力は物理/魔法/炎/雷を別フィールドで保持。強化段階別ARは未収録。",
+      "sourceUrl": "https://darksouls.wikidot.com/weapons-tabview",
+      "upgradePaths": {
+        "standard": {
+          "maxLevel": 15,
+          "attackValues": null,
+          "status": "not_verified"
+        }
+      },
+      "fireAttack": 64
+    },
+    {
+      "id": "mace",
+      "name": "メイス",
+      "type": "槌",
+      "weight": 4.0,
+      "attack": 91,
+      "str": "B",
+      "dex": "-",
+      "reqStr": 12,
+      "reqDex": 0,
+      "reqInt": 0,
+      "reqFaith": 0,
+      "durability": 250,
+      "dataStatus": "wiki_reference_base_damage",
+      "sourceNote": "基礎攻撃力・重量・必要能力値・能力補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。攻撃力は物理/魔法/炎/雷を別フィールドで保持。強化段階別ARは未収録。",
+      "sourceUrl": "https://darksouls.wikidot.com/weapons-tabview",
+      "upgradePaths": {
+        "standard": {
+          "maxLevel": 15,
+          "attackValues": null,
+          "status": "not_verified"
+        }
+      }
+    },
+    {
+      "id": "morning_star",
+      "name": "モーニングスター",
+      "type": "槌",
+      "weight": 4.0,
+      "attack": 83,
+      "str": "C",
+      "dex": "-",
+      "reqStr": 11,
+      "reqDex": 0,
+      "reqInt": 0,
+      "reqFaith": 0,
+      "durability": 200,
+      "dataStatus": "wiki_reference_base_damage",
+      "sourceNote": "基礎攻撃力・重量・必要能力値・能力補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。攻撃力は物理/魔法/炎/雷を別フィールドで保持。強化段階別ARは未収録。",
+      "sourceUrl": "https://darksouls.wikidot.com/weapons-tabview",
+      "upgradePaths": {
+        "standard": {
+          "maxLevel": 15,
+          "attackValues": null,
+          "status": "not_verified"
+        }
+      },
+      "specialNotes": "出血300"
+    },
+    {
+      "id": "pickaxe",
+      "name": "つるはし",
+      "type": "槌",
+      "weight": 4.0,
+      "attack": 89,
+      "str": "B",
+      "dex": "-",
+      "reqStr": 14,
+      "reqDex": 0,
+      "reqInt": 0,
+      "reqFaith": 0,
+      "durability": 250,
+      "dataStatus": "wiki_reference_base_damage",
+      "sourceNote": "基礎攻撃力・重量・必要能力値・能力補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。攻撃力は物理/魔法/炎/雷を別フィールドで保持。強化段階別ARは未収録。",
+      "sourceUrl": "https://darksouls.wikidot.com/weapons-tabview",
+      "upgradePaths": {
+        "standard": {
+          "maxLevel": 15,
+          "attackValues": null,
+          "status": "not_verified"
+        }
+      }
+    },
+    {
+      "id": "reinforced_club",
+      "name": "強化クラブ",
+      "type": "槌",
+      "weight": 4.0,
+      "attack": 97,
+      "str": "C",
+      "dex": "-",
+      "reqStr": 12,
+      "reqDex": 0,
+      "reqInt": 0,
+      "reqFaith": 0,
+      "durability": 100,
+      "dataStatus": "wiki_reference_base_damage",
+      "sourceNote": "基礎攻撃力・重量・必要能力値・能力補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。攻撃力は物理/魔法/炎/雷を別フィールドで保持。強化段階別ARは未収録。",
+      "sourceUrl": "https://darksouls.wikidot.com/weapons-tabview",
+      "upgradePaths": {
+        "standard": {
+          "maxLevel": 15,
+          "attackValues": null,
+          "status": "not_verified"
+        }
+      },
+      "specialNotes": "出血300"
+    },
+    {
+      "id": "warpick",
+      "name": "ウォーピック",
+      "type": "槌",
+      "weight": 3.5,
+      "attack": 91,
+      "str": "C",
+      "dex": "D",
+      "reqStr": 11,
+      "reqDex": 10,
+      "reqInt": 0,
+      "reqFaith": 0,
+      "durability": 220,
+      "dataStatus": "wiki_reference_base_damage",
+      "sourceNote": "基礎攻撃力・重量・必要能力値・能力補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。攻撃力は物理/魔法/炎/雷を別フィールドで保持。強化段階別ARは未収録。",
+      "sourceUrl": "https://darksouls.wikidot.com/weapons-tabview",
+      "upgradePaths": {
+        "standard": {
+          "maxLevel": 15,
+          "attackValues": null,
+          "status": "not_verified"
+        }
+      }
+    },
+    {
+      "id": "chaos_blade",
+      "name": "混沌の刃",
+      "type": "刀",
+      "weight": 6.0,
+      "attack": 144,
+      "str": "-",
+      "dex": "B",
+      "reqStr": 16,
+      "reqDex": 14,
+      "reqInt": 0,
+      "reqFaith": 0,
+      "durability": 120,
+      "dataStatus": "wiki_reference_base_damage",
+      "sourceNote": "基礎攻撃力・重量・必要能力値・能力補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。攻撃力は物理/魔法/炎/雷を別フィールドで保持。強化段階別ARは未収録。",
+      "sourceUrl": "https://darksouls.wikidot.com/weapons-tabview",
+      "upgradePaths": {
+        "standard": {
+          "maxLevel": 15,
+          "attackValues": null,
+          "status": "not_verified"
+        }
+      },
+      "specialNotes": "出血300。攻撃命中時に使用者HP減少"
+    },
+    {
+      "id": "iaito",
+      "name": "居合刀",
+      "type": "刀",
+      "weight": 5.0,
+      "attack": 88,
+      "str": "-",
+      "dex": "B",
+      "reqStr": 14,
+      "reqDex": 20,
+      "reqInt": 0,
+      "reqFaith": 0,
+      "durability": 80,
+      "dataStatus": "wiki_reference_base_damage",
+      "sourceNote": "基礎攻撃力・重量・必要能力値・能力補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。攻撃力は物理/魔法/炎/雷を別フィールドで保持。強化段階別ARは未収録。",
+      "sourceUrl": "https://darksouls.wikidot.com/weapons-tabview",
+      "upgradePaths": {
+        "standard": {
+          "maxLevel": 15,
+          "attackValues": null,
+          "status": "not_verified"
+        }
+      },
+      "specialNotes": "出血300"
+    },
+    {
+      "id": "washing_pole",
+      "name": "物干し竿",
+      "type": "刀",
+      "weight": 8.0,
+      "attack": 90,
+      "str": "D",
+      "dex": "D",
+      "reqStr": 20,
+      "reqDex": 16,
+      "reqInt": 0,
+      "reqFaith": 0,
+      "durability": 60,
+      "dataStatus": "wiki_reference_base_damage",
+      "sourceNote": "基礎攻撃力・重量・必要能力値・能力補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。攻撃力は物理/魔法/炎/雷を別フィールドで保持。強化段階別ARは未収録。",
+      "sourceUrl": "https://darksouls.wikidot.com/weapons-tabview",
+      "upgradePaths": {
+        "standard": {
+          "maxLevel": 15,
+          "attackValues": null,
+          "status": "not_verified"
+        }
+      },
+      "specialNotes": "出血300"
+    },
+    {
+      "id": "channelers_trident",
+      "name": "伝道者の三叉槍",
+      "type": "槍",
+      "weight": 6.0,
+      "attack": 70,
+      "str": "E",
+      "dex": "C",
+      "reqStr": 16,
+      "reqDex": 16,
+      "reqInt": 24,
+      "reqFaith": 0,
+      "durability": 240,
+      "dataStatus": "wiki_reference_base_damage",
+      "sourceNote": "基礎攻撃力・重量・必要能力値・能力補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。攻撃力は物理/魔法/炎/雷を別フィールドで保持。強化段階別ARは未収録。",
+      "sourceUrl": "https://darksouls.wikidot.com/weapons-tabview",
+      "upgradePaths": {
+        "standard": {
+          "maxLevel": 15,
+          "attackValues": null,
+          "status": "not_verified"
+        }
+      },
+      "magicAttack": 115
+    },
+    {
+      "id": "demons_spear",
+      "name": "デーモンの槍",
+      "type": "槍",
+      "weight": 4.0,
+      "attack": 100,
+      "str": "C",
+      "dex": "C",
+      "reqStr": 12,
+      "reqDex": 10,
+      "reqInt": 0,
+      "reqFaith": 0,
+      "durability": 400,
+      "dataStatus": "wiki_reference_base_damage",
+      "sourceNote": "基礎攻撃力・重量・必要能力値・能力補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。攻撃力は物理/魔法/炎/雷を別フィールドで保持。強化段階別ARは未収録。",
+      "sourceUrl": "https://darksouls.wikidot.com/weapons-tabview",
+      "upgradePaths": {
+        "standard": {
+          "maxLevel": 15,
+          "attackValues": null,
+          "status": "not_verified"
+        }
+      },
+      "lightningAttack": 120
+    },
+    {
+      "id": "dragon_slayer_spear",
+      "name": "竜狩りの槍",
+      "type": "槍",
+      "weight": 10.0,
+      "attack": 95,
+      "str": "C",
+      "dex": "B",
+      "reqStr": 24,
+      "reqDex": 24,
+      "reqInt": 0,
+      "reqFaith": 0,
+      "durability": 300,
+      "dataStatus": "wiki_reference_base_damage",
+      "sourceNote": "基礎攻撃力・重量・必要能力値・能力補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。攻撃力は物理/魔法/炎/雷を別フィールドで保持。強化段階別ARは未収録。",
+      "sourceUrl": "https://darksouls.wikidot.com/weapons-tabview",
+      "upgradePaths": {
+        "standard": {
+          "maxLevel": 15,
+          "attackValues": null,
+          "status": "not_verified"
+        }
+      },
+      "lightningAttack": 65,
+      "specialNotes": "雷属性攻撃力65"
+    },
+    {
+      "id": "four_pronged_plow",
+      "name": "四又鋤",
+      "type": "槍",
+      "weight": 5.5,
+      "attack": 75,
+      "str": "D",
+      "dex": "C",
+      "reqStr": 15,
+      "reqDex": 12,
+      "reqInt": 0,
+      "reqFaith": 0,
+      "durability": 300,
+      "dataStatus": "wiki_reference_base_damage",
+      "sourceNote": "基礎攻撃力・重量・必要能力値・能力補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。攻撃力は物理/魔法/炎/雷を別フィールドで保持。強化段階別ARは未収録。",
+      "sourceUrl": "https://darksouls.wikidot.com/weapons-tabview",
+      "upgradePaths": {
+        "standard": {
+          "maxLevel": 15,
+          "attackValues": null,
+          "status": "not_verified"
+        }
+      }
+    },
+    {
+      "id": "moonlight_butterfly_horn",
+      "name": "月光蝶の角",
+      "type": "槍",
+      "weight": 4.0,
+      "attack": 0,
+      "str": "-",
+      "dex": "-",
+      "reqStr": 12,
+      "reqDex": 0,
+      "reqInt": 14,
+      "reqFaith": 0,
+      "durability": 160,
+      "dataStatus": "wiki_reference_base_damage",
+      "sourceNote": "基礎攻撃力・重量・必要能力値・能力補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。攻撃力は物理/魔法/炎/雷を別フィールドで保持。強化段階別ARは未収録。",
+      "sourceUrl": "https://darksouls.wikidot.com/weapons-tabview",
+      "upgradePaths": {
+        "standard": {
+          "maxLevel": 15,
+          "attackValues": null,
+          "status": "not_verified"
+        }
+      },
+      "magicAttack": 120
+    },
+    {
+      "id": "partizan",
+      "name": "パルチザン",
+      "type": "槍",
+      "weight": 4.5,
+      "attack": 80,
+      "str": "D",
+      "dex": "C",
+      "reqStr": 13,
+      "reqDex": 12,
+      "reqInt": 0,
+      "reqFaith": 0,
+      "durability": 160,
+      "dataStatus": "wiki_reference_base_damage",
+      "sourceNote": "基礎攻撃力・重量・必要能力値・能力補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。攻撃力は物理/魔法/炎/雷を別フィールドで保持。強化段階別ARは未収録。",
+      "sourceUrl": "https://darksouls.wikidot.com/weapons-tabview",
+      "upgradePaths": {
+        "standard": {
+          "maxLevel": 15,
+          "attackValues": null,
+          "status": "not_verified"
+        }
+      }
+    },
+    {
+      "id": "pike",
+      "name": "パイク",
+      "type": "槍",
+      "weight": 10.0,
+      "attack": 86,
+      "str": "D",
+      "dex": "C",
+      "reqStr": 24,
+      "reqDex": 10,
+      "reqInt": 0,
+      "reqFaith": 0,
+      "durability": 180,
+      "dataStatus": "wiki_reference_base_damage",
+      "sourceNote": "基礎攻撃力・重量・必要能力値・能力補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。攻撃力は物理/魔法/炎/雷を別フィールドで保持。強化段階別ARは未収録。",
+      "sourceUrl": "https://darksouls.wikidot.com/weapons-tabview",
+      "upgradePaths": {
+        "standard": {
+          "maxLevel": 15,
+          "attackValues": null,
+          "status": "not_verified"
+        }
+      }
+    },
+    {
+      "id": "silver_knight_spear",
+      "name": "銀騎士の槍",
+      "type": "槍",
+      "weight": 6.0,
+      "attack": 163,
+      "str": "E",
+      "dex": "C",
+      "reqStr": 16,
+      "reqDex": 22,
+      "reqInt": 0,
+      "reqFaith": 0,
+      "durability": 300,
+      "dataStatus": "wiki_reference_base_damage",
+      "sourceNote": "基礎攻撃力・重量・必要能力値・能力補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。攻撃力は物理/魔法/炎/雷を別フィールドで保持。強化段階別ARは未収録。",
+      "sourceUrl": "https://darksouls.wikidot.com/weapons-tabview",
+      "upgradePaths": {
+        "standard": {
+          "maxLevel": 15,
+          "attackValues": null,
+          "status": "not_verified"
+        }
+      },
+      "specialNotes": "神聖110"
+    },
+    {
+      "id": "spear",
+      "name": "スピア",
+      "type": "槍",
+      "weight": 3.5,
+      "attack": 80,
+      "str": "D",
+      "dex": "C",
+      "reqStr": 11,
+      "reqDex": 10,
+      "reqInt": 0,
+      "reqFaith": 0,
+      "durability": 180,
+      "dataStatus": "wiki_reference_base_damage",
+      "sourceNote": "基礎攻撃力・重量・必要能力値・能力補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。攻撃力は物理/魔法/炎/雷を別フィールドで保持。強化段階別ARは未収録。",
+      "sourceUrl": "https://darksouls.wikidot.com/weapons-tabview",
+      "upgradePaths": {
+        "standard": {
+          "maxLevel": 15,
+          "attackValues": null,
+          "status": "not_verified"
+        }
+      }
+    },
+    {
+      "id": "winged_spear",
+      "name": "ウィングドスピア",
+      "type": "槍",
+      "weight": 4.5,
+      "attack": 86,
+      "str": "E",
+      "dex": "C",
+      "reqStr": 13,
+      "reqDex": 15,
+      "reqInt": 0,
+      "reqFaith": 0,
+      "durability": 140,
+      "dataStatus": "wiki_reference_base_damage",
+      "sourceNote": "基礎攻撃力・重量・必要能力値・能力補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。攻撃力は物理/魔法/炎/雷を別フィールドで保持。強化段階別ARは未収録。",
+      "sourceUrl": "https://darksouls.wikidot.com/weapons-tabview",
+      "upgradePaths": {
+        "standard": {
+          "maxLevel": 15,
+          "attackValues": null,
+          "status": "not_verified"
+        }
+      }
+    },
+    {
+      "id": "abyss_greatsword",
+      "name": "深淵の大剣",
+      "type": "大剣",
+      "weight": 9.0,
+      "attack": 160,
+      "str": "C",
+      "dex": "C",
+      "reqStr": 22,
+      "reqDex": 18,
+      "reqInt": 18,
+      "reqFaith": 18,
+      "durability": 300,
+      "dataStatus": "wiki_reference_base_damage",
+      "sourceNote": "基礎攻撃力・重量・必要能力値・能力補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。攻撃力は物理/魔法/炎/雷を別フィールドで保持。強化段階別ARは未収録。",
+      "sourceUrl": "https://darksouls.wikidot.com/weapons-tabview",
+      "upgradePaths": {
+        "standard": {
+          "maxLevel": 15,
+          "attackValues": null,
+          "status": "not_verified"
+        }
+      },
+      "specialNotes": "人間性によって攻撃力が変化"
+    },
+    {
+      "id": "bastard_sword",
+      "name": "バスタードソード",
+      "type": "大剣",
+      "weight": 6.0,
+      "attack": 105,
+      "str": "C",
+      "dex": "C",
+      "reqStr": 16,
+      "reqDex": 10,
+      "reqInt": 0,
+      "reqFaith": 0,
+      "durability": 200,
+      "dataStatus": "wiki_reference_base_damage",
+      "sourceNote": "基礎攻撃力・重量・必要能力値・能力補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。攻撃力は物理/魔法/炎/雷を別フィールドで保持。強化段階別ARは未収録。",
+      "sourceUrl": "https://darksouls.wikidot.com/weapons-tabview",
+      "upgradePaths": {
+        "standard": {
+          "maxLevel": 15,
+          "attackValues": null,
+          "status": "not_verified"
+        }
+      }
+    },
+    {
+      "id": "black_knight_sword",
+      "name": "黒騎士の剣",
+      "type": "大剣",
+      "weight": 8.0,
+      "attack": 220,
+      "str": "C",
+      "dex": "E",
+      "reqStr": 20,
+      "reqDex": 18,
+      "reqInt": 0,
+      "reqFaith": 0,
+      "durability": 300,
+      "dataStatus": "wiki_reference_base_damage",
+      "sourceNote": "基礎攻撃力・重量・必要能力値・能力補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。攻撃力は物理/魔法/炎/雷を別フィールドで保持。強化段階別ARは未収録。",
+      "sourceUrl": "https://darksouls.wikidot.com/weapons-tabview",
+      "upgradePaths": {
+        "standard": {
+          "maxLevel": 15,
+          "attackValues": null,
+          "status": "not_verified"
+        }
+      }
+    },
+    {
+      "id": "crystal_greatsword",
+      "name": "結晶の大剣",
+      "type": "大剣",
+      "weight": 8.0,
+      "attack": 190,
+      "str": "C",
+      "dex": "C",
+      "reqStr": 20,
+      "reqDex": 10,
+      "reqInt": 0,
+      "reqFaith": 0,
+      "durability": 60,
+      "dataStatus": "wiki_reference_base_damage",
+      "sourceNote": "基礎攻撃力・重量・必要能力値・能力補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。攻撃力は物理/魔法/炎/雷を別フィールドで保持。強化段階別ARは未収録。",
+      "sourceUrl": "https://darksouls.wikidot.com/weapons-tabview",
+      "upgradePaths": {
+        "standard": {
+          "maxLevel": 15,
+          "attackValues": null,
+          "status": "not_verified"
+        }
+      },
+      "specialNotes": "修理不可"
+    },
+    {
+      "id": "flamberge",
+      "name": "フランベルジェ",
+      "type": "大剣",
+      "weight": 6.0,
+      "attack": 100,
+      "str": "D",
+      "dex": "C",
+      "reqStr": 16,
+      "reqDex": 14,
+      "reqInt": 0,
+      "reqFaith": 0,
+      "durability": 160,
+      "dataStatus": "wiki_reference_base_damage",
+      "sourceNote": "基礎攻撃力・重量・必要能力値・能力補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。攻撃力は物理/魔法/炎/雷を別フィールドで保持。強化段階別ARは未収録。",
+      "sourceUrl": "https://darksouls.wikidot.com/weapons-tabview",
+      "upgradePaths": {
+        "standard": {
+          "maxLevel": 15,
+          "attackValues": null,
+          "status": "not_verified"
+        }
+      },
+      "specialNotes": "出血300"
+    },
+    {
+      "id": "great_lord_greatsword",
+      "name": "グウィンの大剣",
+      "type": "大剣",
+      "weight": 8.0,
+      "attack": 256,
+      "str": "D",
+      "dex": "D",
+      "reqStr": 20,
+      "reqDex": 10,
+      "reqInt": 0,
+      "reqFaith": 0,
+      "durability": 400,
+      "dataStatus": "wiki_reference_base_damage",
+      "sourceNote": "基礎攻撃力・重量・必要能力値・能力補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。攻撃力は物理/魔法/炎/雷を別フィールドで保持。強化段階別ARは未収録。",
+      "sourceUrl": "https://darksouls.wikidot.com/weapons-tabview",
+      "upgradePaths": {
+        "standard": {
+          "maxLevel": 15,
+          "attackValues": null,
+          "status": "not_verified"
+        }
+      }
+    },
+    {
+      "id": "greatsword_of_artorias",
+      "name": "アルトリウスの大剣",
+      "type": "大剣",
+      "weight": 10.0,
+      "attack": 120,
+      "str": "C",
+      "dex": "C",
+      "reqStr": 24,
+      "reqDex": 18,
+      "reqInt": 20,
+      "reqFaith": 20,
+      "durability": 400,
+      "dataStatus": "wiki_reference_base_damage",
+      "sourceNote": "基礎攻撃力・重量・必要能力値・能力補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。攻撃力は物理/魔法/炎/雷を別フィールドで保持。強化段階別ARは未収録。",
+      "sourceUrl": "https://darksouls.wikidot.com/weapons-tabview",
+      "upgradePaths": {
+        "standard": {
+          "maxLevel": 15,
+          "attackValues": null,
+          "status": "not_verified"
+        }
+      },
+      "magicAttack": 85,
+      "specialNotes": "神聖140"
+    },
+    {
+      "id": "cursed_greatsword_of_artorias",
+      "name": "アルトリウスの大剣（呪）",
+      "type": "大剣",
+      "weight": 10.0,
+      "attack": 178,
+      "str": "C",
+      "dex": "C",
+      "reqStr": 24,
+      "reqDex": 18,
+      "reqInt": 18,
+      "reqFaith": 18,
+      "durability": 400,
+      "dataStatus": "wiki_reference_base_damage",
+      "sourceNote": "基礎攻撃力・重量・必要能力値・能力補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。攻撃力は物理/魔法/炎/雷を別フィールドで保持。強化段階別ARは未収録。",
+      "sourceUrl": "https://darksouls.wikidot.com/weapons-tabview",
+      "upgradePaths": {
+        "standard": {
+          "maxLevel": 15,
+          "attackValues": null,
+          "status": "not_verified"
+        }
+      },
+      "specialNotes": "亡霊に攻撃可能"
+    },
+    {
+      "id": "man_serpent_greatsword",
+      "name": "蛇人の大剣",
+      "type": "大剣",
+      "weight": 10.0,
+      "attack": 110,
+      "str": "B",
+      "dex": "-",
+      "reqStr": 24,
+      "reqDex": 0,
+      "reqInt": 0,
+      "reqFaith": 0,
+      "durability": 300,
+      "dataStatus": "wiki_reference_base_damage",
+      "sourceNote": "基礎攻撃力・重量・必要能力値・能力補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。攻撃力は物理/魔法/炎/雷を別フィールドで保持。強化段階別ARは未収録。",
+      "sourceUrl": "https://darksouls.wikidot.com/weapons-tabview",
+      "upgradePaths": {
+        "standard": {
+          "maxLevel": 15,
+          "attackValues": null,
+          "status": "not_verified"
+        }
+      }
+    },
+    {
+      "id": "moonlight_greatsword",
+      "name": "月光の大剣",
+      "type": "大剣",
+      "weight": 6.0,
+      "attack": 0,
+      "str": "-",
+      "dex": "-",
+      "reqStr": 16,
+      "reqDex": 10,
+      "reqInt": 28,
+      "reqFaith": 0,
+      "durability": 300,
+      "dataStatus": "wiki_reference_base_damage",
+      "sourceNote": "基礎攻撃力・重量・必要能力値・能力補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。攻撃力は物理/魔法/炎/雷を別フィールドで保持。強化段階別ARは未収録。",
+      "sourceUrl": "https://darksouls.wikidot.com/weapons-tabview",
+      "upgradePaths": {
+        "standard": {
+          "maxLevel": 15,
+          "attackValues": null,
+          "status": "not_verified"
+        }
+      },
+      "magicAttack": 132
+    },
+    {
+      "id": "obsidian_greatsword",
+      "name": "黒竜の大剣",
+      "type": "大剣",
+      "weight": 8.0,
+      "attack": 320,
+      "str": "-",
+      "dex": "-",
+      "reqStr": 20,
+      "reqDex": 16,
+      "reqInt": 0,
+      "reqFaith": 0,
+      "durability": 350,
+      "dataStatus": "wiki_reference_base_damage",
+      "sourceNote": "基礎攻撃力・重量・必要能力値・能力補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。攻撃力は物理/魔法/炎/雷を別フィールドで保持。強化段階別ARは未収録。",
+      "sourceUrl": "https://darksouls.wikidot.com/weapons-tabview",
+      "upgradePaths": {
+        "standard": {
+          "maxLevel": 15,
+          "attackValues": null,
+          "status": "not_verified"
+        }
+      }
+    },
+    {
+      "id": "stone_greatsword",
+      "name": "石の大剣",
+      "type": "大剣",
+      "weight": 18.0,
+      "attack": 148,
+      "str": "C",
+      "dex": "C",
+      "reqStr": 40,
+      "reqDex": 10,
+      "reqInt": 0,
+      "reqFaith": 0,
+      "durability": 800,
+      "dataStatus": "wiki_reference_base_damage",
+      "sourceNote": "基礎攻撃力・重量・必要能力値・能力補正はDark Souls Wiki (Wikidot) Weapons tabviewの掲載値。攻撃力は物理/魔法/炎/雷を別フィールドで保持。強化段階別ARは未収録。",
+      "sourceUrl": "https://darksouls.wikidot.com/weapons-tabview",
+      "upgradePaths": {
+        "standard": {
+          "maxLevel": 15,
+          "attackValues": null,
+          "status": "not_verified"
+        }
+      },
+      "magicAttack": 100
     }
   ]
 }
