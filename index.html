@@ -1,10 +1,10 @@
 <!doctype html>
 <html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>DSR Stat PvP Simulator v0.4.0</title>
+<title>DSR Stat PvP Simulator v0.4.2</title>
 <style>
 :root{color-scheme:dark;--bg:#101318;--p:#1a2028;--p2:#242d37;--line:#394553;--txt:#e8edf2;--muted:#9eabb8;--gold:#d6ad62;--green:#83c7a2;--red:#e18a83}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--txt);font:14px/1.5 system-ui,-apple-system,sans-serif}
-header{padding:20px max(16px,calc((100vw - 1240px)/2));background:linear-gradient(120deg,#292e37,#11161d);border-bottom:1px solid var(--line)}h1{font-size:21px;color:var(--gold);margin:0}header p{margin:4px 0 0;color:var(--muted);font-size:12px}
+header{padding:20px max(16px,calc((100vw - 1240px)/2));background:linear-gradient(120deg,#292e37,#11161d);border-bottom:1px solid var(--line)}h1{font-size:21px;color:var(--gold);margin:0}.version{display:inline-block;margin-left:9px;padding:2px 8px;border:1px solid #987543;border-radius:99px;background:#302719;color:#e9d5a9;font-size:11px;vertical-align:middle;letter-spacing:.03em}header p{margin:4px 0 0;color:var(--muted);font-size:12px}
 main{max-width:1240px;margin:auto;padding:16px}.tabs,.toolbar{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}button,.tab{background:var(--p2);border:1px solid var(--line);color:var(--txt);padding:8px 11px;border-radius:8px;cursor:pointer}button.primary,.tab.active{background:#5b4829;border-color:#987543}
 .layout{display:grid;grid-template-columns:minmax(300px,.95fr) minmax(320px,1.05fr);gap:14px;align-items:start}.panel{background:var(--p);border:1px solid var(--line);border-radius:12px;padding:14px;margin-bottom:13px}
 h2{font-size:15px;color:var(--gold);margin:0 0 12px}h3{font-size:13px;margin:14px 0 7px;color:#d7e0e9}.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
@@ -24,7 +24,7 @@ input,select{width:100%;background:#0f141a;color:var(--txt);border:1px solid var
 .notice{padding:10px;border:1px solid #735c32;background:#302719;border-radius:8px;color:#e9d5a9;font-size:11px}.hidden{display:none!important}.itemlist{max-height:260px;overflow:auto}.itemrow{display:flex;justify-content:space-between;gap:8px;padding:7px 0;border-bottom:1px solid var(--line)}
 @media(max-width:820px){.layout{grid-template-columns:1fr}}@media(max-width:480px){main{padding:10px}.panel{padding:11px}.stats{grid-template-columns:repeat(2,1fr)}}
 </style></head><body>
-<header><h1>DARK SOULS REMASTERED / BUILD SIMULATOR</h1><p>入力画面 ＋ キャラクターシート｜装備・魔法・対人戦チェック｜JSON編集対応</p></header>
+<header><h1>DARK SOULS REMASTERED / BUILD SIMULATOR <span class="version" id="appVersion">v0.4.2</span></h1><p>入力画面 ＋ キャラクターシート｜装備・魔法・対人戦チェック｜JSON編集対応</p></header>
 <main>
 <nav class="tabs"><button class="tab active" data-tab="sim">シミュレーター</button><button class="tab" data-tab="catalog">データ編集</button><button class="tab" data-tab="manage">ビルド・JSON管理</button></nav>
 <section id="sim"><div class="layout"><div>
@@ -121,7 +121,7 @@ function calc(){
  const remaining=totalPoints-spent;
  $("pointsLeft").textContent=remaining;
  $("pointsLeft").parentElement.classList.toggle("negative",remaining<0);
- const vit=num("vit"),att=num("att"),end=num("end"),str=num("str"),dex=num("dex");
+ const vit=num("vit"),att=num("att"),end=num("end"),str=num("str"),dex=num("dex"),intStat=num("int"),faithStat=num("fth");
  const equipIds=["weapon1","weapon2","weapon3","weapon4","head","chest","hands","legs"], eq=[];
  equipIds.forEach(id=>{let x=find("weapons",$(id).value)||find("shields",$(id).value)||find("armor",$(id).value);if(x)eq.push(x);});
  const rings=[$("ring1").value,$("ring2").value].map(id=>find("rings",id)).filter(Boolean);
@@ -135,10 +135,10 @@ function calc(){
  $("weight").textContent=total.toFixed(1);$("ratio").textContent=ratio.toFixed(1)+"%";$("roll").textContent=roll;$("poise").textContent=poise;
  $("meter").style.width=Math.min(100,ratio)+"%";$("maxLoad").textContent=max.toFixed(1);$("rollDetail").textContent=roll;$("bp").textContent=(db.rules.poiseBreakpoints||[]).filter(x=>poise>=x).join(", ")||"到達なし";
  const w=find("weapons",$("weapon1").value), upgrade=num("upgrade"), buff=num("buff");
- if(w){let scale=db.rules.weaponScaling;let strEff=Math.max(0,str-(w.reqStr||0)),dexEff=Math.max(0,dex-(w.reqDex||0));let bonus=(scale[w.str||"なし"]||0)*strEff+(scale[w.dex||"なし"]||0)*dexEff;let ar=Math.round((w.attack||0)*(1+upgrade*.025)+bonus+bBuff(buff));$("attack").textContent=ar;$("upgradeLabel").textContent="+"+upgrade;$("req").textContent=`筋${w.reqStr||0} / 技${w.reqDex||0}`;$("scaling").textContent=`${w.name}｜筋力 ${w.str||"—"}・技量 ${w.dex||"—"}｜要求能力未達は別途確認してください。`;}else{$("attack").textContent="—";$("upgradeLabel").textContent="—";$("req").textContent="—";$("scaling").textContent="武器を選択してください。";}
+ if(w){let scale=db.rules.weaponScaling;let strEff=Math.max(0,str-(w.reqStr||0)),dexEff=Math.max(0,dex-(w.reqDex||0));let bonus=(scale[w.str||"なし"]||0)*strEff+(scale[w.dex||"なし"]||0)*dexEff;let ar=Math.round((w.attack||0)*(1+upgrade*.025)+bonus+bBuff(buff));$("attack").textContent=ar;$("upgradeLabel").textContent="+"+upgrade;$("req").textContent=`筋${w.reqStr||0} / 技${w.reqDex||0} / 理${w.reqInt||0} / 信${w.reqFaith||0}`;$("scaling").textContent=`${w.name}｜筋力 ${w.str||"—"}・技量 ${w.dex||"—"}｜要求能力未達は別途確認してください。`;}else{$("attack").textContent="—";$("upgradeLabel").textContent="—";$("req").textContent="—";$("scaling").textContent="武器を選択してください。";}
  const sum=k=>armor.reduce((s,x)=>s+(Number(x[k])||0),0);$("dphys").textContent=sum("defPhys");$("dmagic").textContent=sum("defMagic");$("dfire").textContent=sum("defFire");$("dlight").textContent=sum("defLightning");
  let spellSlots=0;["spell1","spell2","spell3","spell4"].forEach(id=>{let s=find("spells",$(id).value);if(s)spellSlots+=s.slots||1;});
- const warnings=[];if(ratio>=100)warnings.push("装備重量100%以上：ローリング不可");else if(ratio>50)warnings.push("重量比50%超：重ロリ域");if(poise<31)warnings.push("強靭度31未満：強靭を重視する構成では要検討");if(w&&str<(w.reqStr||0))warnings.push("筋力要求を満たしていません");if(w&&dex<(w.reqDex||0))warnings.push("技量要求を満たしていません");if(spellSlots>attunementSlots(att))warnings.push("選択魔法のスロット数が記憶力の目安を超えています");
+ const warnings=[];if(ratio>=100)warnings.push("装備重量100%以上：ローリング不可");else if(ratio>50)warnings.push("重量比50%超：重ロリ域");if(poise<31)warnings.push("強靭度31未満：強靭を重視する構成では要検討");if(w&&str<(w.reqStr||0))warnings.push("筋力要求を満たしていません");if(w&&dex<(w.reqDex||0))warnings.push("技量要求を満たしていません");if(w&&intStat<(w.reqInt||0))warnings.push("理力要求を満たしていません");if(w&&faithStat<(w.reqFaith||0))warnings.push("信仰要求を満たしていません");if(spellSlots>attunementSlots(att))warnings.push("選択魔法のスロット数が記憶力の目安を超えています");
  $("checks").innerHTML=(warnings.length?warnings.map(x=>`<div class="pill warn">⚠ ${esc(x)}</div>`).join(""):'<span class="pill good">基本チェック上の警告なし</span>')+`<div class="kv"><span>選択魔法スロット</span><b>${spellSlots}</b></div><div class="kv"><span>記憶力のスロット目安</span><b>${attunementSlots(att)}</b></div><div class="kv"><span>強靭度（指輪込み）</span><b>${poise}</b></div>`;
 }
 function bBuff(v){return v;}
