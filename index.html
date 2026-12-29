@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>DSR Build Simulator v0.2.0</title>
+<title>DSR Build Simulator v0.2.5</title>
 <style>
 :root{color-scheme:dark;--bg:#101318;--p:#1a2028;--p2:#242d37;--line:#394553;--txt:#e8edf2;--muted:#9eabb8;--gold:#d6ad62;--green:#83c7a2;--red:#e18a83}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--txt);font:14px/1.5 system-ui,-apple-system,sans-serif}
@@ -10,6 +10,8 @@ main{max-width:1240px;margin:auto;padding:16px}.tabs,.toolbar{display:flex;gap:8
 h2{font-size:15px;color:var(--gold);margin:0 0 12px}h3{font-size:13px;margin:14px 0 7px;color:#d7e0e9}.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
 label{display:block;color:var(--muted);font-size:11px}
 .sl-row{display:flex;align-items:center;gap:7px;margin-top:4px}
+.stat-head{display:flex;align-items:center;justify-content:space-between;gap:6px;min-height:18px}
+.base-value{white-space:nowrap;color:var(--gold);font-size:10px;font-weight:600;background:#302719;border:1px solid #6e5936;border-radius:5px;padding:1px 6px}
 .sl-row input{flex:1;min-width:0;margin-top:0}
 .points-badge{white-space:nowrap;display:inline-flex;align-items:center;gap:4px;padding:8px 9px;border:1px solid #80683d;border-radius:7px;background:#302719;color:#e9d5a9;font-size:11px}
 .points-badge strong{font-size:16px;color:var(--gold);font-variant-numeric:tabular-nums}
@@ -34,10 +36,10 @@ input,select{width:100%;background:#0f141a;color:var(--txt);border:1px solid var
 <span class="points-badge" aria-live="polite">残り <strong id="pointsLeft">—</strong> pt</span>
 </div>
 </label>
-<label>体力 VIT<input id="vit" type="number" value="50" min="1" max="99"></label><label>記憶力 ATT<input id="att" type="number" value="14" min="1" max="99"></label>
-<label>持久力 END<input id="end" type="number" value="40" min="1" max="99"></label><label>筋力 STR<input id="str" type="number" value="40" min="1" max="99"></label>
-<label>技量 DEX<input id="dex" type="number" value="40" min="1" max="99"></label><label>耐久力 RES<input id="res" type="number" value="8" min="1" max="99"></label>
-<label>理力 INT<input id="int" type="number" value="10" min="1" max="99"></label><label>信仰 FTH<input id="fth" type="number" value="10" min="1" max="99"></label>
+<label><span class="stat-head">体力 VIT <span class="base-value" id="base-vit">初期値 11</span></span><input id="vit" type="number" value="50" min="1" max="99"></label><label><span class="stat-head">記憶力 ATT <span class="base-value" id="base-att">初期値 8</span></span><input id="att" type="number" value="14" min="1" max="99"></label>
+<label><span class="stat-head">持久力 END <span class="base-value" id="base-end">初期値 12</span></span><input id="end" type="number" value="40" min="1" max="99"></label><label><span class="stat-head">筋力 STR <span class="base-value" id="base-str">初期値 13</span></span><input id="str" type="number" value="40" min="1" max="99"></label>
+<label><span class="stat-head">技量 DEX <span class="base-value" id="base-dex">初期値 13</span></span><input id="dex" type="number" value="40" min="1" max="99"></label><label><span class="stat-head">耐久力 RES <span class="base-value" id="base-res">初期値 11</span></span><input id="res" type="number" value="8" min="1" max="99"></label>
+<label><span class="stat-head">理力 INT <span class="base-value" id="base-int">初期値 9</span></span><input id="int" type="number" value="10" min="1" max="99"></label><label><span class="stat-head">信仰 FTH <span class="base-value" id="base-fth">初期値 9</span></span><input id="fth" type="number" value="10" min="1" max="99"></label>
 </div><p class="muted">残りポイントは、素性の初期能力値を基準にSLと能力値から自動計算します。</p></div>
 <div class="panel"><h2>装備・魔法</h2><div class="fields">
 <label>右手1<select id="weapon1"></select></label><label>右手2<select id="weapon2"></select></label><label>左手1<select id="weapon3"></select></label><label>左手2<select id="weapon4"></select></label>
@@ -62,7 +64,7 @@ input,select{width:100%;background:#0f141a;color:var(--txt);border:1px solid var
 <section id="manage" class="hidden"><div class="panel"><h2>ビルド保存・比較</h2><div class="toolbar"><input id="saveName" placeholder="保存名"><button class="primary" id="saveBuild">現在のビルドを保存</button></div><div id="buildList" class="itemlist"></div><p class="muted">保存内容はこのブラウザ内に保存されます。端末やブラウザを変える場合はJSONをバックアップしてください。</p></div><div class="panel"><h2>JSONデータ</h2><div class="toolbar"><button class="primary" id="exportJson">ゲームデータを書き出す</button><label class="tab">JSONを読み込む<input id="importJson" type="file" accept=".json,application/json" style="display:none"></label><button id="resetData">初期データに戻す</button></div><div class="notice">本版は全機能を配置したプロトタイプです。装備カタログは代表データ、武器攻撃力は簡易係数による概算です。全武器・強化派生・魔法・防具の完全収録版ではありません。数値はゲーム内データと照合しながら更新する前提です。</div><pre id="rules" style="white-space:pre-wrap;color:#bdc8d3;background:#10151b;padding:10px;border-radius:8px"></pre></div></section>
 </main>
 <script>
-const initial={"meta": {"game": "Dark Souls Remastered", "version": "0.2.0", "catalogStatus": "代表データ。全装備・全派生を網羅した確定版ではありません。"}, "rules": {"rollThresholdsPercent": {"fast": 25, "mid": 50, "max": 100}, "poiseBreakpoints": [21, 31, 42, 53, 61, 76], "rings": {"ハベルの指輪": {"loadMultiplier": 1.5}, "寵愛と加護の指輪": {"loadMultiplier": 1.2}, "狼の指輪": {"poiseBonus": 40}, "暗い木目指輪": {"flipRoll": true}}, "weaponScaling": {"E": 0.25, "D": 0.5, "C": 0.75, "B": 1.0, "A": 1.4, "S": 1.8, "なし": 0}}, "weapons": [{"id": "longsword", "name": "ロングソード", "type": "直剣", "weight": 3, "attack": 200, "str": "C", "dex": "C", "reqStr": 10, "reqDex": 10}, {"id": "uchigatana", "name": "打刀", "type": "刀", "weight": 5, "attack": 225, "str": "E", "dex": "A", "reqStr": 14, "reqDex": 14}, {"id": "claymore", "name": "クレイモア", "type": "大剣", "weight": 6, "attack": 200, "str": "C", "dex": "C", "reqStr": 16, "reqDex": 10}, {"id": "zweihander", "name": "ツヴァイヘンダー", "type": "特大剣", "weight": 10, "attack": 300, "str": "C", "dex": "D", "reqStr": 24, "reqDex": 10}, {"id": "great_club", "name": "グレートクラブ", "type": "大槌", "weight": 12, "attack": 337, "str": "A", "dex": "なし", "reqStr": 28, "reqDex": 0}, {"id": "murakumo", "name": "ムラクモ", "type": "大曲剣", "weight": 10, "attack": 280, "str": "E", "dex": "A", "reqStr": 28, "reqDex": 13}, {"id": "rapier", "name": "レイピア", "type": "刺剣", "weight": 1.5, "attack": 150, "str": "E", "dex": "B", "reqStr": 8, "reqDex": 12}], "shields": [{"id": "grass", "name": "草紋の盾", "type": "中盾", "weight": 3}, {"id": "heater", "name": "ヒーターシールド", "type": "小盾", "weight": 2}, {"id": "bkshield", "name": "黒騎士の盾", "type": "中盾", "weight": 6}], "armor": [{"id": "ghelm", "name": "巨人の兜", "slot": "head", "weight": 6, "poise": 12, "defPhys": 36, "defMagic": 18, "defFire": 24, "defLightning": 20}, {"id": "gbody", "name": "巨人の鎧", "slot": "chest", "weight": 14, "poise": 36, "defPhys": 80, "defMagic": 42, "defFire": 55, "defLightning": 48}, {"id": "ghands", "name": "巨人の手甲", "slot": "hands", "weight": 6, "poise": 12, "defPhys": 32, "defMagic": 16, "defFire": 21, "defLightning": 18}, {"id": "glegs", "name": "巨人の足甲", "slot": "legs", "weight": 8, "poise": 18, "defPhys": 44, "defMagic": 22, "defFire": 29, "defLightning": 25}, {"id": "hhelm", "name": "ハベルの兜", "slot": "head", "weight": 6, "poise": 18, "defPhys": 40, "defMagic": 20, "defFire": 28, "defLightning": 22}, {"id": "hbody", "name": "ハベルの鎧", "slot": "chest", "weight": 20, "poise": 36, "defPhys": 92, "defMagic": 46, "defFire": 62, "defLightning": 50}, {"id": "hhands", "name": "ハベルの手甲", "slot": "hands", "weight": 6, "poise": 18, "defPhys": 36, "defMagic": 18, "defFire": 24, "defLightning": 20}, {"id": "hlegs", "name": "ハベルの足甲", "slot": "legs", "weight": 10, "poise": 18, "defPhys": 50, "defMagic": 25, "defFire": 34, "defLightning": 27}], "rings": [{"id": "havels", "name": "ハベルの指輪"}, {"id": "favor", "name": "寵愛と加護の指輪"}, {"id": "wolf", "name": "狼の指輪"}, {"id": "dwgr", "name": "暗い木目指輪"}], "spells": [{"id": "soularrow", "name": "ソウルの矢", "type": "魔術", "slots": 1}, {"id": "greatarrow", "name": "強いソウルの矢", "type": "魔術", "slots": 1}, {"id": "crystal", "name": "結晶槍", "type": "魔術", "slots": 1}, {"id": "power", "name": "内なる大力", "type": "呪術", "slots": 1}, {"id": "greatlight", "name": "大王の大剣", "type": "奇跡", "slots": 1}]};
+const initial={"meta": {"game": "Dark Souls Remastered", "version": "0.2.5", "catalogStatus": "代表データ。全装備・全派生を網羅した確定版ではありません。"}, "rules": {"rollThresholdsPercent": {"fast": 25, "mid": 50, "max": 100}, "poiseBreakpoints": [21, 31, 42, 53, 61, 76], "rings": {"ハベルの指輪": {"loadMultiplier": 1.5}, "寵愛と加護の指輪": {"loadMultiplier": 1.2}, "狼の指輪": {"poiseBonus": 40}, "暗い木目指輪": {"flipRoll": true}}, "weaponScaling": {"E": 0.25, "D": 0.5, "C": 0.75, "B": 1.0, "A": 1.4, "S": 1.8, "なし": 0}}, "weapons": [{"id": "longsword", "name": "ロングソード", "type": "直剣", "weight": 3, "attack": 200, "str": "C", "dex": "C", "reqStr": 10, "reqDex": 10}, {"id": "uchigatana", "name": "打刀", "type": "刀", "weight": 5, "attack": 225, "str": "E", "dex": "A", "reqStr": 14, "reqDex": 14}, {"id": "claymore", "name": "クレイモア", "type": "大剣", "weight": 6, "attack": 200, "str": "C", "dex": "C", "reqStr": 16, "reqDex": 10}, {"id": "zweihander", "name": "ツヴァイヘンダー", "type": "特大剣", "weight": 10, "attack": 300, "str": "C", "dex": "D", "reqStr": 24, "reqDex": 10}, {"id": "great_club", "name": "グレートクラブ", "type": "大槌", "weight": 12, "attack": 337, "str": "A", "dex": "なし", "reqStr": 28, "reqDex": 0}, {"id": "murakumo", "name": "ムラクモ", "type": "大曲剣", "weight": 10, "attack": 280, "str": "E", "dex": "A", "reqStr": 28, "reqDex": 13}, {"id": "rapier", "name": "レイピア", "type": "刺剣", "weight": 1.5, "attack": 150, "str": "E", "dex": "B", "reqStr": 8, "reqDex": 12}], "shields": [{"id": "grass", "name": "草紋の盾", "type": "中盾", "weight": 3}, {"id": "heater", "name": "ヒーターシールド", "type": "小盾", "weight": 2}, {"id": "bkshield", "name": "黒騎士の盾", "type": "中盾", "weight": 6}], "armor": [{"id": "ghelm", "name": "巨人の兜", "slot": "head", "weight": 6, "poise": 12, "defPhys": 36, "defMagic": 18, "defFire": 24, "defLightning": 20}, {"id": "gbody", "name": "巨人の鎧", "slot": "chest", "weight": 14, "poise": 36, "defPhys": 80, "defMagic": 42, "defFire": 55, "defLightning": 48}, {"id": "ghands", "name": "巨人の手甲", "slot": "hands", "weight": 6, "poise": 12, "defPhys": 32, "defMagic": 16, "defFire": 21, "defLightning": 18}, {"id": "glegs", "name": "巨人の足甲", "slot": "legs", "weight": 8, "poise": 18, "defPhys": 44, "defMagic": 22, "defFire": 29, "defLightning": 25}, {"id": "hhelm", "name": "ハベルの兜", "slot": "head", "weight": 6, "poise": 18, "defPhys": 40, "defMagic": 20, "defFire": 28, "defLightning": 22}, {"id": "hbody", "name": "ハベルの鎧", "slot": "chest", "weight": 20, "poise": 36, "defPhys": 92, "defMagic": 46, "defFire": 62, "defLightning": 50}, {"id": "hhands", "name": "ハベルの手甲", "slot": "hands", "weight": 6, "poise": 18, "defPhys": 36, "defMagic": 18, "defFire": 24, "defLightning": 20}, {"id": "hlegs", "name": "ハベルの足甲", "slot": "legs", "weight": 10, "poise": 18, "defPhys": 50, "defMagic": 25, "defFire": 34, "defLightning": 27}], "rings": [{"id": "havels", "name": "ハベルの指輪"}, {"id": "favor", "name": "寵愛と加護の指輪"}, {"id": "wolf", "name": "狼の指輪"}, {"id": "dwgr", "name": "暗い木目指輪"}], "spells": [{"id": "soularrow", "name": "ソウルの矢", "type": "魔術", "slots": 1}, {"id": "greatarrow", "name": "強いソウルの矢", "type": "魔術", "slots": 1}, {"id": "crystal", "name": "結晶槍", "type": "魔術", "slots": 1}, {"id": "power", "name": "内なる大力", "type": "呪術", "slots": 1}, {"id": "greatlight", "name": "大王の大剣", "type": "奇跡", "slots": 1}]};
 let db=JSON.parse(JSON.stringify(initial)), selected=null;
 const $=id=>document.getElementById(id), num=id=>Number($(id).value)||0, items=c=>db[c]||[], find=(c,id)=>items(c).find(x=>x.id===id);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -83,6 +85,18 @@ const classBases={
  "持たざる者":[6,11,11,11,11,11,11,11,11]
 };
 const statIds=["vit","att","end","str","dex","res","int","fth"];
+function updateBaseValues(){
+ const base=classBases[$("origin").value]||classBases["戦士"];
+ statIds.forEach((id,i)=>{const el=$("base-"+id);if(el)el.textContent="初期値 "+base[i+1];});
+}
+// 素性を変更したら、その素性の初期SL・初期能力値を入力欄へ反映する。
+function applyOriginBase(){
+ const base=classBases[$("origin").value]||classBases["戦士"];
+ $("sl").value=base[0];
+ statIds.forEach((id,i)=>{$(id).value=base[i+1];});
+ updateBaseValues();
+ calc();
+}
 function updateRemainingPoints(){
  const originEl=$("origin"), slEl=$("sl"), output=$("pointsLeft");
  if(!originEl||!slEl||!output)return;
@@ -97,6 +111,7 @@ function updateRemainingPoints(){
  output.parentElement.classList.toggle("negative",remaining<0);
 }
 function calc(){
+ updateBaseValues();
  updateRemainingPoints();
  const base=classBases[$("origin").value]||classBases["戦士"];
  const totalPoints=num("sl")-base[0];
@@ -126,10 +141,11 @@ function calc(){
 }
 function bBuff(v){return v;}
 function attunementSlots(a){return a<10?0:a<12?1:a<14?2:a<16?3:a<19?4:a<23?5:a<28?6:a<34?7:8;}
-["charName","origin","sl","vit","att","end","str","dex","res","int","fth","upgrade","buff","weapon1","weapon2","weapon3","weapon4","head","chest","hands","legs","ring1","ring2","spell1","spell2","spell3","spell4"].forEach(id=>{
+["charName","sl","vit","att","end","str","dex","res","int","fth","upgrade","buff","weapon1","weapon2","weapon3","weapon4","head","chest","hands","legs","ring1","ring2","spell1","spell2","spell3","spell4"].forEach(id=>{
  $(id).addEventListener("input",()=>{updateRemainingPoints();calc();});
  $(id).addEventListener("change",()=>{updateRemainingPoints();calc();});
 });
+$("origin").addEventListener("change",applyOriginBase);
 document.querySelectorAll(".tab[data-tab]").forEach(b=>b.addEventListener("click",()=>{document.querySelectorAll(".tab").forEach(x=>x.classList.toggle("active",x===b));["sim","catalog","manage"].forEach(x=>$(x).classList.toggle("hidden",x!==b.dataset.tab));}));
 function catalog(){let c=$("category").value,q=$("searchItem").value.toLowerCase();$("itemList").innerHTML=items(c).filter(x=>(x.name||"").toLowerCase().includes(q)).map(x=>`<div class="itemrow"><div><b>${esc(x.name)}</b><div class="muted">${esc(x.type||x.slot||"")}・重量 ${x.weight??"—"}・強靭 ${x.poise??"—"}</div></div><button data-id="${esc(x.id)}">編集</button></div>`).join("")||'<p class="muted">データなし</p>';$("itemList").querySelectorAll("button").forEach(b=>b.onclick=()=>{let x=find(c,b.dataset.id);selected=x.id;$("editId").value=x.id;$("editName").value=x.name;$("editType").value=x.type||x.slot||"";$("editWeight").value=x.weight??"";$("editPoise").value=x.poise??"";$("editAttack").value=x.attack??"";$("editStr").value=x.str||"なし";$("editDex").value=x.dex||"なし";});}
 $("category").onchange=catalog;$("searchItem").oninput=catalog;
