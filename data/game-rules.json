@@ -1,0 +1,46 @@
+{
+  "meta": {
+    "game": "Dark Souls Remastered",
+    "schemaVersion": "1.0",
+    "catalogVersion": "0.4.0",
+    "dataPolicy": "既存v0.3.0データを移行。未検証値は確定値として扱わない。"
+  },
+  "rules": {
+    "rollThresholdsPercent": {
+      "fast": 25,
+      "mid": 50,
+      "max": 100
+    },
+    "poiseBreakpoints": [
+      21,
+      31,
+      42,
+      53,
+      61,
+      76
+    ],
+    "rings": {
+      "ハベルの指輪": {
+        "loadMultiplier": 1.5
+      },
+      "寵愛と加護の指輪": {
+        "loadMultiplier": 1.2
+      },
+      "狼の指輪": {
+        "poiseBonus": 40
+      },
+      "暗い木目指輪": {
+        "flipRoll": true
+      }
+    },
+    "weaponScaling": {
+      "E": 0.25,
+      "D": 0.5,
+      "C": 0.75,
+      "B": 1.0,
+      "A": 1.4,
+      "S": 1.8,
+      "なし": 0
+    }
+  }
+}

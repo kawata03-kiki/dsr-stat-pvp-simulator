@@ -1,0 +1,26 @@
+{
+  "meta": {
+    "game": "Dark Souls Remastered",
+    "schemaVersion": "1.0",
+    "catalogVersion": "0.4.0",
+    "dataPolicy": "既存v0.3.0データを移行。未検証値は確定値として扱わない。"
+  },
+  "rings": [
+    {
+      "id": "havels",
+      "name": "ハベルの指輪"
+    },
+    {
+      "id": "favor",
+      "name": "寵愛と加護の指輪"
+    },
+    {
+      "id": "wolf",
+      "name": "狼の指輪"
+    },
+    {
+      "id": "dwgr",
+      "name": "暗い木目指輪"
+    }
+  ]
+}

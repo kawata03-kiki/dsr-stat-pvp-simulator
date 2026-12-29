@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "game": "Dark Souls Remastered",
+    "schemaVersion": "1.0",
+    "catalogVersion": "0.4.0",
+    "dataPolicy": "既存v0.3.0データを移行。未検証値は確定値として扱わない。"
+  },
+  "shields": [
+    {
+      "id": "grass",
+      "name": "草紋の盾",
+      "type": "中盾",
+      "weight": 3
+    },
+    {
+      "id": "heater",
+      "name": "ヒーターシールド",
+      "type": "小盾",
+      "weight": 2
+    },
+    {
+      "id": "bkshield",
+      "name": "黒騎士の盾",
+      "type": "中盾",
+      "weight": 6
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "meta": {
+    "game": "Dark Souls Remastered",
+    "schemaVersion": "1.0",
+    "catalogVersion": "0.4.0",
+    "dataPolicy": "既存v0.3.0データを移行。未検証値は確定値として扱わない。"
+  },
+  "description": "全武器を武器種別で分割せず一元管理する。強化派生データは検証後に追加。",
+  "weapons": [
+    {
+      "id": "longsword",
+      "name": "ロングソード",
+      "type": "直剣",
+      "weight": 3,
+      "attack": 200,
+      "str": "C",
+      "dex": "C",
+      "reqStr": 10,
+      "reqDex": 10,
+      "dataStatus": "legacy_approximation",
+      "sourceNote": "v0.3.0既存データを移行。重量・要求値・補正・攻撃力は今後、武器個別資料と照合して検証する。攻撃力は現行簡易計算用。",
+      "upgradePaths": {
+        "standard": {
+          "maxLevel": 15,
+          "attackValues": null,
+          "status": "not_verified"
+        }
+      }
+    },
+    {
+      "id": "uchigatana",
+      "name": "打刀",
+      "type": "刀",
+      "weight": 5,
+      "attack": 225,
+      "str": "E",
+      "dex": "A",
+      "reqStr": 14,
+      "reqDex": 14,
+      "dataStatus": "legacy_approximation",
+      "sourceNote": "v0.3.0既存データを移行。重量・要求値・補正・攻撃力は今後、武器個別資料と照合して検証する。攻撃力は現行簡易計算用。",
+      "upgradePaths": {
+        "standard": {
+          "maxLevel": 15,
+          "attackValues": null,
+          "status": "not_verified"
+        }
+      }
+    },
+    {
+      "id": "claymore",
+      "name": "クレイモア",
+      "type": "大剣",
+      "weight": 6,
+      "attack": 200,
+      "str": "C",
+      "dex": "C",
+      "reqStr": 16,
+      "reqDex": 10,
+      "dataStatus": "legacy_approximation",
+      "sourceNote": "v0.3.0既存データを移行。重量・要求値・補正・攻撃力は今後、武器個別資料と照合して検証する。攻撃力は現行簡易計算用。",
+      "upgradePaths": {
+        "standard": {
+          "maxLevel": 15,
+          "attackValues": null,
+          "status": "not_verified"
+        }
+      }
+    },
+    {
+      "id": "zweihander",
+      "name": "ツヴァイヘンダー",
+      "type": "特大剣",
+      "weight": 10,
+      "attack": 300,
+      "str": "C",
+      "dex": "D",
+      "reqStr": 24,
+      "reqDex": 10,
+      "dataStatus": "legacy_approximation",
+      "sourceNote": "v0.3.0既存データを移行。重量・要求値・補正・攻撃力は今後、武器個別資料と照合して検証する。攻撃力は現行簡易計算用。",
+      "upgradePaths": {
+        "standard": {
+          "maxLevel": 15,
+          "attackValues": null,
+          "status": "not_verified"
+        }
+      }
+    },
+    {
+      "id": "great_club",
+      "name": "グレートクラブ",
+      "type": "大槌",
+      "weight": 12,
+      "attack": 337,
+      "str": "A",
+      "dex": "なし",
+      "reqStr": 28,
+      "reqDex": 0,
+      "dataStatus": "legacy_approximation",
+      "sourceNote": "v0.3.0既存データを移行。重量・要求値・補正・攻撃力は今後、武器個別資料と照合して検証する。攻撃力は現行簡易計算用。",
+      "upgradePaths": {
+        "standard": {
+          "maxLevel": 15,
+          "attackValues": null,
+          "status": "not_verified"
+        }
+      }
+    },
+    {
+      "id": "murakumo",
+      "name": "ムラクモ",
+      "type": "大曲剣",
+      "weight": 10,
+      "attack": 280,
+      "str": "E",
+      "dex": "A",
+      "reqStr": 28,
+      "reqDex": 13,
+      "dataStatus": "legacy_approximation",
+      "sourceNote": "v0.3.0既存データを移行。重量・要求値・補正・攻撃力は今後、武器個別資料と照合して検証する。攻撃力は現行簡易計算用。",
+      "upgradePaths": {
+        "standard": {
+          "maxLevel": 15,
+          "attackValues": null,
+          "status": "not_verified"
+        }
+      }
+    },
+    {
+      "id": "rapier",
+      "name": "レイピア",
+      "type": "刺剣",
+      "weight": 1.5,
+      "attack": 150,
+      "str": "E",
+      "dex": "B",
+      "reqStr": 8,
+      "reqDex": 12,
+      "dataStatus": "legacy_approximation",
+      "sourceNote": "v0.3.0既存データを移行。重量・要求値・補正・攻撃力は今後、武器個別資料と照合して検証する。攻撃力は現行簡易計算用。",
+      "upgradePaths": {
+        "standard": {
+          "maxLevel": 15,
+          "attackValues": null,
+          "status": "not_verified"
+        }
+      }
+    }
+  ]
+}

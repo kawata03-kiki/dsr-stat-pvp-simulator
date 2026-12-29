@@ -1,0 +1,98 @@
+{
+  "meta": {
+    "game": "Dark Souls Remastered",
+    "schemaVersion": "1.0",
+    "catalogVersion": "0.4.0",
+    "dataPolicy": "既存v0.3.0データを移行。未検証値は確定値として扱わない。"
+  },
+  "armor": [
+    {
+      "id": "ghelm",
+      "name": "巨人の兜",
+      "slot": "head",
+      "weight": 6,
+      "poise": 12,
+      "defPhys": 36,
+      "defMagic": 18,
+      "defFire": 24,
+      "defLightning": 20
+    },
+    {
+      "id": "gbody",
+      "name": "巨人の鎧",
+      "slot": "chest",
+      "weight": 14,
+      "poise": 36,
+      "defPhys": 80,
+      "defMagic": 42,
+      "defFire": 55,
+      "defLightning": 48
+    },
+    {
+      "id": "ghands",
+      "name": "巨人の手甲",
+      "slot": "hands",
+      "weight": 6,
+      "poise": 12,
+      "defPhys": 32,
+      "defMagic": 16,
+      "defFire": 21,
+      "defLightning": 18
+    },
+    {
+      "id": "glegs",
+      "name": "巨人の足甲",
+      "slot": "legs",
+      "weight": 8,
+      "poise": 18,
+      "defPhys": 44,
+      "defMagic": 22,
+      "defFire": 29,
+      "defLightning": 25
+    },
+    {
+      "id": "hhelm",
+      "name": "ハベルの兜",
+      "slot": "head",
+      "weight": 6,
+      "poise": 18,
+      "defPhys": 40,
+      "defMagic": 20,
+      "defFire": 28,
+      "defLightning": 22
+    },
+    {
+      "id": "hbody",
+      "name": "ハベルの鎧",
+      "slot": "chest",
+      "weight": 20,
+      "poise": 36,
+      "defPhys": 92,
+      "defMagic": 46,
+      "defFire": 62,
+      "defLightning": 50
+    },
+    {
+      "id": "hhands",
+      "name": "ハベルの手甲",
+      "slot": "hands",
+      "weight": 6,
+      "poise": 18,
+      "defPhys": 36,
+      "defMagic": 18,
+      "defFire": 24,
+      "defLightning": 20
+    },
+    {
+      "id": "hlegs",
+      "name": "ハベルの足甲",
+      "slot": "legs",
+      "weight": 10,
+      "poise": 18,
+      "defPhys": 50,
+      "defMagic": 25,
+      "defFire": 34,
+      "defLightning": 27
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "meta": {
+    "game": "Dark Souls Remastered",
+    "schemaVersion": "1.0",
+    "catalogVersion": "0.4.0",
+    "dataPolicy": "既存v0.3.0データを移行。未検証値は確定値として扱わない。"
+  },
+  "spells": [
+    {
+      "id": "soularrow",
+      "name": "ソウルの矢",
+      "type": "魔術",
+      "slots": 1
+    },
+    {
+      "id": "greatarrow",
+      "name": "強いソウルの矢",
+      "type": "魔術",
+      "slots": 1
+    },
+    {
+      "id": "crystal",
+      "name": "結晶槍",
+      "type": "魔術",
+      "slots": 1
+    },
+    {
+      "id": "power",
+      "name": "内なる大力",
+      "type": "呪術",
+      "slots": 1
+    },
+    {
+      "id": "greatlight",
+      "name": "大王の大剣",
+      "type": "奇跡",
+      "slots": 1
+    }
+  ]
+}
